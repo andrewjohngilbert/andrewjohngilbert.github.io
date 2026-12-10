@@ -91,3 +91,43 @@
     background: transparent !important; /* Ensure inner is transparent */
   }
 </style>
+
+<!-- Button-style links, used at the top of the home page -->
+<style>
+  .button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .button-row a,
+  .button-row a:visited {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #0056b3;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #0056b3;
+    font-weight: bold;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .button-row-main a,
+  .button-row-main a:visited,
+  .button-row a:hover,
+  .button-row a:focus {
+    background: #0056b3;
+    color: #ffffff;
+    text-decoration: none;
+    text-shadow: none;
+  }
+  .button-row-main a:hover,
+  .button-row-main a:focus {
+    background: #003d80;
+    border-color: #003d80;
+  }
+  .button-row a:focus-visible {
+    outline: 3px solid #ffb703;
+    outline-offset: 2px;
+  }
+</style>
