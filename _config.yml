@@ -15,6 +15,7 @@ include:
   - PULL_REQUEST_TEMPLATE.md
 
 title: Dr Andrew Gilbert
-description: Dr Andrew Gilbert Associate Professor in Machine Learning
+tagline: "Machine Learning & Computer Vision, University of Surrey"
+description: "Dr Andrew Gilbert is an Associate Professor in Machine Learning at the University of Surrey, researching computer vision, video understanding and generative AI for the creative industries."
 
 google_analytics: "G-81D6829LG0"

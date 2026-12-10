@@ -1,3 +1,8 @@
+---
+title: Dr Andrew Gilbert
+image: /assets/images/andrew-gilbert-portrait.jpg
+---
+
 # Dr. Andrew Gilbert
 ### Exploring the intersection of AI, creativity, and human-centered design
 
@@ -7,13 +12,13 @@
 [<i class="fas fa-map-marker-alt"></i> Centre for Creative Arts and Technologies](https://c-cats.ac/)
 Department of Music and Media, Faculty of Arts and Social Sciences, University of Surrey
 
-<a href="https://www.linkedin.com/in/andrew-gilbert" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+<a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 
 [Biography](#biography-of-dr-andrew-gilbert---machine-learning-and-ai-research) [PhD Students](#phd-students) [Contact Me](#contact-me) [Research Updates](#research-updates) [Gilbertine Weekend Away](#gilbertine-weekend-away) [Publications](#publications)
 
 <p align="left">
   <img src="{{ site.baseurl }}/assets/images/Andrew Gilbert-5518best.jpg" alt="Dr. Andrew Gilbert" loading="lazy" style="display:inline-block; width:48%; max-width:500px; margin-right:2%; vertical-align:top;"/>
-  <img src="{{ site.baseurl }}/assets/images/EdDinner.jpg" alt="Dr. Andrew Gilbert at a formal dinner" loading="lazy" style="display:inline-block; width:48%; max-width:500px; vertical-align:top;"/>
+  <img src="{{ site.baseurl }}/assets/images/EdDinner.jpg" alt="Dr. Andrew Gilbert's research group at a pub meal" loading="lazy" style="display:inline-block; width:48%; max-width:500px; vertical-align:top;"/>
 </p>
 
 # Biography of Dr. Andrew Gilbert - Machine Learning and AI Research
@@ -22,7 +27,7 @@ Department of Music and Media, Faculty of Arts and Social Sciences, University o
 
 Dr Andrew Gilbert is an Associate Professor in Machine Learning at the University of Surrey, where he co-leads the interdisciplinary Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)). His [research](https://scholar.google.co.uk/citations?hl=en&user=oLUdxEUAAAAJ) lies at the intersection of computer vision, generative modelling, and multimodal learning, with a particular focus on building interpretable and human-centred AI systems. His work aims to develop machines that not only see and recognise the world, but also understand and creatively respond to it.
 
-Dr Gilbert has made significant contributions to the fields of video understanding, , [long-form video captioning](https://andrewjohngilbert.github.io/DANTE-AD/), [visual style modelling](https://andrewjohngilbert.github.io/neat), and [AI-driven story understanding](https://andrewjohngilbert.github.io/Rethinking_genre/). A distinctive feature of his research is its integration into the creative industries, applying technical advances to domains such as media production, [performance capture](https://cvssp.org/projects/totalcapture/TotalCapture/), and digital arts. From training models to [classify genre from movie trailers](https://andrewjohngilbert.github.io/Rethinking_genre/) to designing systems that can [generate synthetic images](https://andrewjohngilbert.github.io/multitwine/) and narrative content, his work consistently pushes the boundaries of how AI can support and enhance human creativity.
+Dr Gilbert has made significant contributions to the fields of video understanding, [long-form video captioning](https://andrewjohngilbert.github.io/DANTE-AD/), [visual style modelling](https://andrewjohngilbert.github.io/neat), and [AI-driven story understanding](https://andrewjohngilbert.github.io/Rethinking_genre/). A distinctive feature of his research is its integration into the creative industries, applying technical advances to domains such as media production, [performance capture](https://cvssp.org/projects/totalcapture/TotalCapture/), and digital arts. From training models to [classify genre from movie trailers](https://andrewjohngilbert.github.io/Rethinking_genre/) to designing systems that can [generate synthetic images](https://andrewjohngilbert.github.io/multitwine/) and narrative content, his work consistently pushes the boundaries of how AI can support and enhance human creativity.
 
 He leads a [vibrant and diverse team](https://andrewjohngilbert.github.io/gilbertineweekendaway2026/) of PhD students, collaborating on cutting-edge projects in areas such as [self-supervised learning from video](https://andrewjohngilbert.github.io/mofo/), [video diffusion models](https://soon-yau.github.io/CameraMotionGuidance/), and multimodal scene understanding. Many of these projects are conducted in close partnership with creative practitioners, industry partners, and other academic disciplines, reflecting Dr Gilbert’s commitment to interdisciplinary and impact-driven research.
 
@@ -45,7 +50,7 @@ Interested in collaborating or pursuing a PhD? [Email me](mailto:andrew.gilbert@
 ## Gilbertine Lab Files
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/gilbertines/">
-  <img src="{{ site.baseurl }}https://andrewjohngilbert.github.io/gilbertines/gilbertinelogo/LogoSingleColour2026.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/gilbertines/gilbertinelogo/LogoSingleColour2026.png" alt="Gilbertines research group logo" loading="lazy" width="400"/>
 </a>
 </p>
 
@@ -96,7 +101,7 @@ Interpretable and uncertainty-aware scoring for long-term Action Quality Assessm
   <img src="{{ site.baseurl }}/assets/images/SoonEdGradCropSmall.jpg"
        alt="Ed Fish and Soon Graduation Andrew Gilbert">
   <img src="{{ site.baseurl }}/assets/images/Grad26KatMona.jpg"
-       alt="Second image">
+       alt="PhD graduation of Katharina Bötel-Azzinnaro and Mona Ahmadian, 2026">
 </div>
 
 <style>
@@ -134,15 +139,15 @@ Interpretable and uncertainty-aware scoring for long-term Action Quality Assessm
 Working together is crucial for my lab and PhD student, so we go on a yearly trip away
 <p align="left" style="display:flex; gap:10px;">
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2026/" style="display:inline-block; position:relative;">
-    <img src="{{ site.baseurl }}/assets/images/GilbertineIoW2026.jpg" loading="lazy" width="300" style="display:block;"/>
+    <img src="{{ site.baseurl }}/assets/images/GilbertineIoW2026.jpg" alt="Gilbertine research group weekend away, 2026" loading="lazy" width="300" style="display:block;"/>
     <span style="position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.7); color:#fff; padding:4px 12px; border-radius:6px; font-size:1.5em; font-weight:bold;">2026</span>
   </a>
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2025/" style="display:inline-block; position:relative;">
-    <img src="{{ site.baseurl }}/assets/images/IMG-20250702-WA0013.jpg" loading="lazy" width="300" style="display:block;"/>
+    <img src="{{ site.baseurl }}/assets/images/IMG-20250702-WA0013.jpg" alt="Gilbertine research group weekend away, 2025" loading="lazy" width="300" style="display:block;"/>
     <span style="position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.7); color:#fff; padding:4px 12px; border-radius:6px; font-size:1.5em; font-weight:bold;">2025</span>
   </a>
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2024/" style="display:inline-block; position:relative;">
-    <img src="{{ site.baseurl }}/assets/images/Gilbertine2024.jpg" loading="lazy" width="300" style="display:block;"/>
+    <img src="{{ site.baseurl }}/assets/images/Gilbertine2024.jpg" alt="Gilbertine research group weekend away, 2024" loading="lazy" width="300" style="display:block;"/>
     <span style="position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.7); color:#fff; padding:4px 12px; border-radius:6px; font-size:1.5em; font-weight:bold;">2024</span>
   </a>
 </p>
@@ -155,7 +160,7 @@ Working together is crucial for my lab and PhD student, so we go on a yearly tri
 ### [Human–AI Divergence in Ego-Centric Action Recognition](https://andrewjohngilbert.github.io/Human-AI-Divergence/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Human-AI-Divergence/">
-  <img src="{{ site.baseurl }}/assets/images/Human-AI-Divergence-IJCV_Teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/Human-AI-Divergence-IJCV_Teaser.png" alt="Teaser figure for Human–AI Divergence in Ego-Centric Action Recognition" loading="lazy" width="400"/>
 </a>
 </p>
 Sadegh Rahmaniboldaji and Filip Rybansky and Anya Hurlbert and Quoc Vuong and Frank Guerin and Andrew Gilbert, International Journal of Computer Vision (IJCV), 2026
@@ -163,7 +168,7 @@ Sadegh Rahmaniboldaji and Filip Rybansky and Anya Hurlbert and Quoc Vuong and Fr
 ### [FilmCam](https://yash-research.github.io/filmcam/)
 <p align="left">
 <a href="https://yash-research.github.io/filmcam/">
-  <img src="{{ site.baseurl }}/assets/images/filmcam_TeaserSmall.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/filmcam_TeaserSmall.jpg" alt="Teaser figure for FilmCam" loading="lazy" width="400"/>
 </a>
 </p>
 Yash Kulthe, Andrew Gilbert, John Collomosse, NeuIPS 2026
@@ -171,7 +176,7 @@ Yash Kulthe, Andrew Gilbert, John Collomosse, NeuIPS 2026
 ### [Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition](https://andrewjohngilbert.github.io/BiScopeNet/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/BiScopeNet/">
-  <img src="{{ site.baseurl }}/assets/images/BiScopeNet_TeaserSmall.jpeg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/BiScopeNet_TeaserSmall.jpeg" alt="Teaser figure for Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition" loading="lazy" width="400"/>
 </a>
 </p>
 Sadegh Rahmaniboldaji and Filip Rybansky and Quoc Vuong and Frank Guerin and Andrew Gilbert, British Machine Vision Conference (BMVC), 2026
@@ -179,7 +184,7 @@ Sadegh Rahmaniboldaji and Filip Rybansky and Quoc Vuong and Frank Guerin and And
 ### [Moving Beyond More Views: Redundancy-Aware Ego--Exo Fusion for Proficiency Estimation](https://andrewjohngilbert.github.io/RedundEgoExo/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/RedundEgoExo/">
-  <img src="{{ site.baseurl }}/assets/images/AdaMVS_TeaserSmall.jpeg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/AdaMVS_TeaserSmall.jpeg" alt="Teaser figure for Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation" loading="lazy" width="400"/>
 </a>
 </p>
 Xu Dong and Wanqing Li and Anthony Adeyemi-Ejeye and Andrew Gilbert, European Conference on Computer Vision (ECCV), 2026
@@ -188,7 +193,7 @@ Xu Dong and Wanqing Li and Anthony Adeyemi-Ejeye and Andrew Gilbert, European Co
 ### [Generative Data Augmentation for Skeleton Action Recognition](https://andrewjohngilbert.github.io/SkelActRec)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/SkelActRec/">
-  <img src="{{ site.baseurl }}/assets/images/SkelActRec-Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/SkelActRec-Teaser.jpg" alt="Teaser figure for Generative Data Augmentation for Skeleton Action Recognition" loading="lazy" width="400"/>
 </a>
 </p>
 Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, 20th IEEE International Conference on Automatic Face and Gesture Recognition FG’26, 2026
@@ -196,7 +201,7 @@ Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, 20th IEEE Internatio
 ### [Early TCP Flow Length Regression with Machine Learning](https://andrewjohngilbert.github.io/TCPFlowLength/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/TCPFlowLength/">
-  <img src="{{ site.baseurl }}/assets/images/TCPFlowLength-Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/TCPFlowLength-Teaser.jpg" alt="Teaser figure for Early TCP Flow Length Regression with Machine Learning" loading="lazy" width="400"/>
 </a>
 </p>
 Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert, IEEE Wireless Communications and Networking Conference (WCNC), Track 4: Emerging Technologies, Network Architectures, and Applications, 2026
@@ -204,7 +209,7 @@ Anthony Orme, Anthony Adeyemi-Ejeye, Andrew Gilbert, IEEE Wireless Communication
 ### [Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition](https://andrewjohngilbert.github.io/VisualFeats/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/VisualFeats/">
-  <img src="{{ site.baseurl }}/assets/images/VisualFeatsTeaserWide.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/VisualFeatsTeaserWide.jpg" alt="Teaser figure for Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition" loading="lazy" width="400"/>
 </a>
 </p>
 Filip Rybansky, Sadegh Rahmani, Andrew Gilbert,  Frank Guerin, Anya Hurlbert, Quoc Vuong, bioRxiv, 2026.02.15.705896 2026
@@ -213,7 +218,7 @@ Filip Rybansky, Sadegh Rahmani, Andrew Gilbert,  Frank Guerin, Anya Hurlbert, Qu
 ### [Intelligent Video Understanding: Self-Supervised and Multimodal Learning](https://andrewjohngilbert.github.io/monathesis/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/monathesis/">
-  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" alt="PhD thesis: Intelligent Video Understanding: Self-Supervised and Multimodal Learning" loading="lazy" width="400"/>
 </a>
 </p>
 Mona Ahmadian, Thesis, 2026
@@ -221,7 +226,7 @@ Mona Ahmadian, Thesis, 2026
 ### [No Anchor, No Trust: Inference Journalism and the Empathy–Ethics Paradox in AI Nonfiction](https://andrewjohngilbert.github.io/KatThesis/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/KatThesis/">
-  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" alt="PhD thesis: No Anchor, No Trust: Inference Journalism and the Empathy–Ethics Paradox in AI Nonfiction" loading="lazy" width="400"/>
 </a>
 </p>
 Katharina Botel-Azzinnaro, Thesis, 2026
@@ -229,7 +234,7 @@ Katharina Botel-Azzinnaro, Thesis, 2026
 ### [Camera Tracking Systems and their Democratisation](https://andrewjohngilbert.github.io/CameraTrackingDemocratization/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/">
-  <img src="{{ site.baseurl }}/assets/images/CameraTracking_Democratisation_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/CameraTracking_Democratisation_Teaser.jpg" alt="Teaser figure for Camera Tracking Systems and their Democratisation" loading="lazy" width="400"/>
 </a>
 </p>
 Irene Muñoz López, Andrew Gilbert SMPTE Motion Imaging Journal, 2026
@@ -240,7 +245,7 @@ Irene Muñoz López, Andrew Gilbert SMPTE Motion Imaging Journal, 2026
 ### [UIL-AQA: Uncertainty-aware Clip-level Interpretable Action Quality Assessment](https://andrewjohngilbert.github.io/UILAQA/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/UILAQA/">
-  <img src="{{ site.baseurl }}/assets/images/UIL-AQA_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/UIL-AQA_Teaser.jpg" alt="Teaser figure for UIL-AQA: Uncertainty-aware Clip-level Interpretable Action Quality Assessment" loading="lazy" width="400"/>
 </a>
 </p>
 Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, International Journal of Computer Vision (IJCV), 2025
@@ -250,7 +255,7 @@ Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, Internat
 ### [Boosting Camera Motion Control for Video Diffusion Transformers](https://soon-yau.github.io/CameraMotionGuidance/)
 <p align="left">
 <a href="https://soon-yau.github.io/CameraMotionGuidance/">
-  <img src="{{ site.baseurl }}/assets/images/CamControlBoosting.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/CamControlBoosting.png" alt="Teaser figure for Boosting Camera Motion Control for Video Diffusion Transformers" loading="lazy" width="400"/>
 </a>
 </p>
 Soon Yau Cheong, Duygu Ceylan, Armin Mustafa, Andrew Gilbert, Chun-Hao Paul Huang, The 36th British Machine Vision Conference (BMVC'25) 2025
@@ -258,7 +263,7 @@ Soon Yau Cheong, Duygu Ceylan, Armin Mustafa, Andrew Gilbert, Chun-Hao Paul Huan
 ### [MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields](https://andrewjohngilbert.github.io/multinerf-iccv/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/multinerf/">
-  <img src="{{ site.baseurl }}/assets/images/MultiNerf-teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/MultiNerf-teaser.png" alt="Teaser figure for MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields" loading="lazy" width="400"/>
 </a>
 </p>
 Yash Kulthe, Andrew Gilbert, John Collomosse, International Conference on Computer Vision  (ICCV'25) - The 1st Workshop on Authenticity & Provenance in the age of Generative AI (APAI'25), 2025
@@ -266,7 +271,7 @@ Yash Kulthe, Andrew Gilbert, John Collomosse, International Conference on Comput
 ### [PLOT-TAL--Prompt Learning with Optimal Transport for Few-Shot Temporal Action Localization](https://andrewjohngilbert.github.io/PLOT-TAL/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/PLOT-TAL/">
-  <img src="{{ site.baseurl }}/assets/images/PLotal_teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/PLotal_teaser.jpg" alt="Teaser figure for PLOT-TAL–Prompt Learning with Optimal Transport for Few-Shot Temporal Action Localization" loading="lazy" width="400"/>
 </a>
 </p>
 Ed Fish, Andrew Gilbert, International Confernce on Computer Vision  (ICCV'25) - 6th Workshop on Closing the loop between Vision and Language, 2025
@@ -274,7 +279,7 @@ Ed Fish, Andrew Gilbert, International Confernce on Computer Vision  (ICCV'25) -
 ### [DEL: Dense Event Localization for Multi-modal Audio-Visual Understanding](https://andrewjohngilbert.github.io/DEL_ICCV/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/DEL_ICCV/">
-  <img src="{{ site.baseurl }}/assets/images/MMKM_Del_Teaser_cutdown.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/MMKM_Del_Teaser_cutdown.jpg" alt="Teaser figure for DEL: Dense Event Localization for Multi-modal Audio-Visual Understanding" loading="lazy" width="400"/>
 </a>
 </p>
 Mona Ahmadian, Amir Shirian, Frank Guerin, Andrew Gilbert, International Confernce on Computer Vision  (ICCV'25) - The 4th Workshop on What is Next in Multimodal Foundation Models? (MMFM4) 2025
@@ -283,7 +288,7 @@ Mona Ahmadian, Amir Shirian, Frank Guerin, Andrew Gilbert, International Confern
 ### [Multitwine: Multi-Object Compositing with Text and Layout Control](https://andrewjohngilbert.github.io/multitwine/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/multitwine/">
-  <img src="{{ site.baseurl }}/assets/images/mutitwine_teaserSingle.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/mutitwine_teaserSingle.jpg" alt="Teaser figure for Multitwine: Multi-Object Compositing with Text and Layout Control" loading="lazy" width="400"/>
 </a>
 </p>
 Gemma C Tarrés, Zhe Lin, Zhifei Zhang, He Zhang, Andrew Gilbert, John Collomosse, Soo Ye Kim, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR'25) 2025
@@ -292,7 +297,7 @@ Gemma C Tarrés, Zhe Lin, Zhifei Zhang, He Zhang, Andrew Gilbert, John Collomoss
 ### [Human vs. Machine Minds: Ego-Centric Action Recognition Compared](https://andrewjohngilbert.github.io/HumanvsMachineMinds/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/HumanvsMachineMinds/">
-  <img src="{{ site.baseurl }}/assets/images/HumanvsMachineMindsTeaserWide.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/HumanvsMachineMindsTeaserWide.jpg" alt="Teaser figure for Human vs. Machine Minds: Ego-Centric Action Recognition Compared" loading="lazy" width="400"/>
 </a>
 </p>
 Sadegh Rahmani, Filip Rybansky, Quoc Vuong, Frank Guerin, Andrew Gilbert, IEEE/CVF Conference on Computer Vision and Pattern Recognition - Workshop on Multimodal Algorithmic Reasoning (MAR'25) , 2025
@@ -300,7 +305,7 @@ Sadegh Rahmani, Filip Rybansky, Quoc Vuong, Frank Guerin, Andrew Gilbert, IEEE/C
 ### [DANTE-AD: Dual-Vision Attention Network for Long-Term Audio Description](https://andrewjohngilbert.github.io/DANTE-AD/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/DANTE-AD/">
-  <img src="{{ site.baseurl }}/assets/images/DANTE-ADWideTeaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/DANTE-ADWideTeaser.jpg" alt="Teaser figure for DANTE-AD: Dual-Vision Attention Network for Long-Term Audio Description" loading="lazy" width="400"/>
 </a>
 </p>
 Adrienne Deganutti, Simon Hadfield, Andrew Gilbert, IEEE/CVF Conference on Computer Vision and Pattern Recognition - Workshop on AI for Content Creation Workshop (AICC'25), 2025
@@ -308,7 +313,7 @@ Adrienne Deganutti, Simon Hadfield, Andrew Gilbert, IEEE/CVF Conference on Compu
 ### [Multimodal Conditioning for Controllable Image and Video Generation](https://andrewjohngilbert.github.io/soonthesis/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/soonthesis/">
-  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" alt="PhD thesis: Multimodal Conditioning for Controllable Image and Video Generation" loading="lazy" width="400"/>
 </a>
 </p>
 Soon Yau Cheong, Thesis, 2025
@@ -316,7 +321,7 @@ Soon Yau Cheong, Thesis, 2025
 ### [Content ARCs: Decentralized Content Rights in the Age of Generative AI ](https://andrewjohngilbert.github.io/ContentARCs/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/ContentARCs/">
-  <img src="{{ site.baseurl }}/assets/images/ContentARCs_Teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/ContentARCs_Teaser.png" alt="Teaser figure for Content ARCs: Decentralized Content Rights in the Age of Generative AI" loading="lazy" width="400"/>
 </a>
 </p>
 Kar Balan, Andrew Gilbert, John Collomosse, International Conference on AI and the Digital Economy (CADE'25) 2025
@@ -324,7 +329,7 @@ Kar Balan, Andrew Gilbert, John Collomosse, International Conference on AI and t
 ### [MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields](https://andrewjohngilbert.github.io/multinerf/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/multinerf/">
-  <img src="{{ site.baseurl }}/assets/images/MultiNerf-teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/MultiNerf-teaser.png" alt="Teaser figure for MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields" loading="lazy" width="400"/>
 </a>
 </p>
 Yash Kulthe, Andrew Gilbert, John Collomosse, International Conference on Learning Representations (ICLR'25) - The 1st Workshop on GenAI Watermarking, 2025
@@ -337,7 +342,7 @@ Yash Kulthe, Andrew Gilbert, John Collomosse, International Conference on Learni
 ### [FILS: Self-Supervised Video Feature Prediction In Semantic Language Space](https://andrewjohngilbert.github.io/FILS/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/FILS/">
-  <img src="{{ site.baseurl }}/assets/images/FILS_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/FILS_Teaser.jpg" alt="Teaser figure for FILS: Self-Supervised Video Feature Prediction In Semantic Language Space" loading="lazy" width="400"/>
 </a>
 </p>
 Mona Ahmadian, Frank Guerin, Andrew Gilbert, The 35th British Machine Vision Conference (BMVC'24) 2024
@@ -345,7 +350,7 @@ Mona Ahmadian, Frank Guerin, Andrew Gilbert, The 35th British Machine Vision Con
 ### [Interpretable Long-term Action Quality Assessment](https://andrewjohngilbert.github.io/InterpretAQA/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/InterpretAQA/">
-  <img src="{{ site.baseurl }}/assets/images/IntrpretAQATeaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/IntrpretAQATeaser.png" alt="Teaser figure for Interpretable Long-term Action Quality Assessment" loading="lazy" width="400"/>
 </a>
 </p>
 Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye,Andrew Gilbert, The 35th British Machine Vision Conference (BMVC'24) (Oral) 2024
@@ -353,7 +358,7 @@ Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye,Andrew Gilbert, The 35th 
 ### [PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models](https://andrewjohngilbert.github.io/PDFed/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/PDFed/">
-  <img src="{{ site.baseurl }}/assets/images/PDFed_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/PDFed_Teaser.jpg" alt="Teaser figure for PDFed: Privacy-Preserving and Decentralized Asynchronous Federated Learning for Diffusion Models" loading="lazy" width="400"/>
 </a>
 </p>
 Kar Balan, Andrew Gilbert, John Collomosse, Conference on Visual Media Production (CVMP'24) 2024
@@ -361,7 +366,7 @@ Kar Balan, Andrew Gilbert, John Collomosse, Conference on Visual Media Productio
 ### [Advancing Efficiency and Accessibility in Multimodal Video Understanding with Deep Learning](https://andrewjohngilbert.github.io/edthesis/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/edthesis/">
-  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/thesisCrest.jpg" alt="PhD thesis: Advancing Efficiency and Accessibility in Multimodal Video Understanding with Deep Learning" loading="lazy" width="400"/>
 </a>
 </p>
 Ed Fish, Thesis, 2024
@@ -369,7 +374,7 @@ Ed Fish, Thesis, 2024
 ### [Detection and Re-Identification in the case of Horse Racing](https://andrewjohngilbert.github.io/HelmetDetect/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/HelmetDetect/">
-  <img src="{{ site.baseurl }}/assets/images/HelmetDetect_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/HelmetDetect_Teaser.jpg" alt="Teaser figure for Detection and Re-Identification in the case of Horse Racing" loading="lazy" width="400"/>
 </a>
 </p>
 Will Binning, Sadegh Rahmani, Xu Dong, Andrew Gilbert, Conference on Visual Media Production (CVMP'24) 2024
@@ -377,7 +382,7 @@ Will Binning, Sadegh Rahmani, Xu Dong, Andrew Gilbert, Conference on Visual Medi
 ### [Thinking Outside the BBox: Unconstrained Generative Object Compositing](https://andrewjohngilbert.github.io/BBox/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/BBox/">
-  <img src="{{ site.baseurl }}/assets/images/BBox_Teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/BBox_Teaser.png" alt="Teaser figure for Thinking Outside the BBox: Unconstrained Generative Object Compositing" loading="lazy" width="400"/>
 </a>
 </p>
 Gemma C Tarrés, Zhe Lin, Zhifei Zhang, Jianming Zhang, Yizhi Song, Dan Ruta, Andrew Gilbert, John Collomosse, Soo Ye Kim, European Conference on Computer Vision ECCV'24 2024
@@ -385,7 +390,7 @@ Gemma C Tarrés, Zhe Lin, Zhifei Zhang, Jianming Zhang, Yizhi Song, Dan Ruta, An
 ### [ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet](https://soon-yau.github.io/visconet/)
 <p align="left">
 <a href="https://soon-yau.github.io/visconet/">
-  <img src="{{ site.baseurl }}/assets/images/ViscoNet_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/ViscoNet_Teaser.jpg" alt="Teaser figure for ViscoNet: Bridging and Harmonizing Visual and Textual Conditioning for ControlNet" loading="lazy" width="400"/>
 </a>
 </p>
 Soon Cheong, Armin Mustafa, Andrew Gilbert, European Conference of Computer Vision 2024, FashionAI: Exploring the intersection of Fashion and Artificial Intelligence for reshaping the Industry, 2024
@@ -393,7 +398,7 @@ Soon Cheong, Armin Mustafa, Andrew Gilbert, European Conference of Computer Visi
 ### [Diff-nst: Diffusion interleaving for deformable neural style transfer](https://andrewjohngilbert.github.io/diffnst)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/diffnst">
-  <img src="{{ site.baseurl }}/assets/images/diffnst_teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/diffnst_teaser.jpg" alt="Teaser figure for Diff-nst: Diffusion interleaving for deformable neural style transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Dan Ruta, Gemma C Tarrés, Andrew Gilbert, Eli Shechtman, Nick Kolkin, John Collomosse, European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024
@@ -401,7 +406,7 @@ Dan Ruta, Gemma C Tarrés, Andrew Gilbert, Eli Shechtman, Nick Kolkin, John Coll
 ### [Aladin-nst: Self-supervised disentangled representation learning of artistic style through neural style transfer](https://andrewjohngilbert.github.io/aladinnst)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/aladinnst">
-  <img src="{{ site.baseurl }}/assets/images/aladinnst_teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/aladinnst_teaser.png" alt="Teaser figure for Aladin-nst: Self-supervised disentangled representation learning of artistic style through neural style transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Dan Ruta, Gemma Canet Tarres, Alexander Black, Andrew Gilbert, John Collomosse, European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024
@@ -410,7 +415,7 @@ Dan Ruta, Gemma Canet Tarres, Alexander Black, Andrew Gilbert, John Collomosse, 
 ### [NeAT: Neural Artistic Tracing for Beautiful Style Transfer](https://andrewjohngilbert.github.io/neat)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/neat">
-  <img src="{{ site.baseurl }}/assets/images/neat_teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/neat_teaser.jpg" alt="Teaser figure for NeAT: Neural Artistic Tracing for Beautiful Style Transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Dan Ruta, Andrew Gilbert, John Collomosse, Eli Shechtman, Nicholas Kolkin, European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024
@@ -418,15 +423,15 @@ Dan Ruta, Andrew Gilbert, John Collomosse, Eli Shechtman, Nicholas Kolkin, Europ
 ### [Interpretable Action Recognition on Hard to Classify Actions](https://andrewjohngilbert.github.io/InterpretActions/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/InterpretActions/">
-  <img src="{{ site.baseurl }}/assets/images/InterpretActions_Teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/InterpretActions_Teaser.png" alt="Teaser figure for Interpretable Action Recognition on Hard to Classify Actions" loading="lazy" width="400"/>
 </a>
 </p>
 Anastasia Anichenko, Frank Guerin, and Andrew Gilbert, European Conference of Computer Vision 2024, Human-inspired Computer Vision Workshop, 2024
 
 ### [DEAR: Depth-Estimated Action Recognition](https://andrewjohngilbert.github.io/dear/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/aear/">
-  <img src="{{ site.baseurl }}/assets/images/dear_teaser.jpg" loading="lazy" width="400"/>
+<a href="https://andrewjohngilbert.github.io/dear/">
+  <img src="{{ site.baseurl }}/assets/images/dear_teaser.jpg" alt="Teaser figure for DEAR: Depth-Estimated Action Recognition" loading="lazy" width="400"/>
 </a>
 </p>
 Sadegh Rahmani, Filip Rybansky, Quoc Vuong, Frank Guerin, Andrew Gilbert, European Conference of Computer Vision 2024, Human-inspired Computer Vision Workshop, 2024
@@ -434,7 +439,7 @@ Sadegh Rahmani, Filip Rybansky, Quoc Vuong, Frank Guerin, Andrew Gilbert, Europe
 ### [Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming](https://andrewjohngilbert.github.io/RapidElephant/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/RapidElephant/">
-  <img src="{{ site.baseurl }}/assets/images/BMSB2024Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/BMSB2024Teaser.jpg" alt="Teaser figure for Towards Rapid Elephant Flow Detection Using Time Series Prediction for OTT Streaming" loading="lazy" width="400"/>
 </a>
 </p>
 Anthony Orme,  Anthony Adeyemi-Ejeye and  Gilbert, Andrew, 19th IEEE International Symposium on Broadband Multimedia Systems and Broadcasting BMSB 2024
@@ -446,15 +451,15 @@ Anthony Orme,  Anthony Adeyemi-Ejeye and  Gilbert, Andrew, 19th IEEE Internation
 ### [Multi-Resolution Audio-Visual Feature Fusion for Temporal Action Localization](https://andrewjohngilbert.github.io/Multi-TAL/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Multi-TAL/">
-  <img src="{{ site.baseurl }}/assets/images/Multi_TAL_Teaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/Multi_TAL_Teaser.jpg" alt="Teaser figure for Multi-Resolution Audio-Visual Feature Fusion for Temporal Action Localization" loading="lazy" width="400"/>
 </a>
 </p>
 Ed Fish, Jon Weinbren, Andrew Gilbert, NeurIPS 2023 Workshop on Machine Learning for Audio, 2023
 
-### [MOFO: MOtion FOcused Self-Supervisionfor Video Understanding](https://andrewjohngilbert.github.io/mofo/)
+### [MOFO: MOtion FOcused Self-Supervision for Video Understanding](https://andrewjohngilbert.github.io/mofo/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/mofo/">
-  <img src="{{ site.baseurl }}/assets/images/mofo_teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/mofo_teaser.png" alt="Teaser figure for MOFO: MOtion FOcused Self-Supervision for Video Understanding" loading="lazy" width="400"/>
 </a>
 </p>
 Mona Ahmadian, Frank Guerin, Andrew Gilbert, NeurIPS 2023 Workshop Self-Supervised Learning: Theory and Practice, 2023
@@ -462,7 +467,7 @@ Mona Ahmadian, Frank Guerin, Andrew Gilbert, NeurIPS 2023 Workshop Self-Supervis
 ### [UPGPT: Universal Diffusion Model for Person Image Generation, Editing and Pose Transfer](https://github.com/soon-yau/upgpt)
 <p align="left">
 <a href="https://github.com/soon-yau/upgpt">
-  <img src="{{ site.baseurl }}/assets/images/UPGPTmodel.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/UPGPTmodel.jpg" alt="Teaser figure for UPGPT: Universal Diffusion Model for Person Image Generation, Editing and Pose Transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Soon Cheong, Armin Mustafa, Andrew Gilbert, ICCVWS'23 2nd computer vision for Metaverse workshop, 2023
@@ -470,7 +475,7 @@ Soon Cheong, Armin Mustafa, Andrew Gilbert, ICCVWS'23 2nd computer vision for Me
 ### [DECORAIT - DECentralized Opt-in/out Registry for AI Training](https://andrewjohngilbert.github.io/Decorait/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Decorait/">
-  <img src="{{ site.baseurl }}/assets/images/Decorait_teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/Decorait_teaser.png" alt="Teaser figure for DECORAIT - DECentralized Opt-in/out Registry for AI Training" loading="lazy" width="400"/>
 </a>
 </p>
  Kar Balan, Alex Black, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collomosse. The 20th ACM SIGGRAPH European Conference on Visual Media Production (CVMP'23), 2023 - Best Paper
@@ -478,7 +483,7 @@ Soon Cheong, Armin Mustafa, Andrew Gilbert, ICCVWS'23 2nd computer vision for Me
 ### [Ekila: synthetic media provenance and attribution for generative art](https://andrewjohngilbert.github.io/ekila)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/ekila">
-  <img src="{{ site.baseurl }}/assets/images/Ekila_teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/Ekila_teaser.png" alt="Teaser figure for Ekila: synthetic media provenance and attribution for generative art" loading="lazy" width="400"/>
 </a>
 </p>
 Kar Balan, Shruti Agarwal, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collomosse, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2023
@@ -514,7 +519,7 @@ arXiv preprint arXiv:2203.04907	5	2022
 ### [Rethinking genre classification with fine grained semantic clustering](https://andrewjohngilbert.github.io/Rethinking_genre)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Rethinking_genre">
-  <img src="{{ site.baseurl }}/assets/images/RethinkingGenre_teaser.png" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/RethinkingGenre_teaser.png" alt="Teaser figure for Rethinking genre classification with fine grained semantic clustering" loading="lazy" width="400"/>
 </a>
 </p>
 Ed Fish, Jon Weinbren, Andrew Gilbert, IEEE International Conference on Image Processing (ICIP), 2021
@@ -708,7 +713,7 @@ O Oshin, A Gilbert, J Illingworth, R Bowden
 ### [Scalable and Adaptable Tracking of Humans in Multiple Camera Systems](https://andrewjohngilbert.github.io/assets/images/GilbertThesis2009.pdf)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/assets/images/GilbertThesis2009.pdf">
-  <img src="{{ site.baseurl }}/assets/images/GilbertThesisTeaser.jpg" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/GilbertThesisTeaser.jpg" alt="PhD thesis: Scalable and Adaptable Tracking of Humans in Multiple Camera Systems" loading="lazy" width="400"/>
 </a>
 </p>
 Doctoral Thesis for Phd in Computer Vision of Andrew Gilbert, University of Surrey, 2008
