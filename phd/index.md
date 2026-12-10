@@ -6,7 +6,8 @@ image: /assets/images/Grad26KatMona.jpg
 
 # PhD opportunities in computer vision and machine learning
 
-[Home](/) · [Research](/research/) · [PhD opportunities](/phd/) · [Publications](/publications/) · [Email](mailto:andrew.gilbert@surrey.ac.uk)
+[Home](/) [Research](/research/) [PhD Opportunities](/phd/) [Publications](/publications/) [Email](mailto:andrew.gilbert@surrey.ac.uk)
+{: .button-row .button-row-main}
 
 I'm Andrew Gilbert, an Associate Professor in Machine Learning at the University of Surrey. I supervise PhD students working on how machines understand, describe and create video and images, often with creative and industry partners, and I'm always looking for good candidates.
 
