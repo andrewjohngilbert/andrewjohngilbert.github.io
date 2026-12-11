@@ -2,320 +2,450 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://andrewjohngilbert.github.io/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/research/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/phd/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/publications/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/BBox/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/BBox/assets/ECCV_2024_Outside_the_BBox_Camera_Ready.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/BBox/assets/bbox_poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/BiScopeNet/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/BiScopeNet/assets/BiScopeNet_BMVC2026.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/CameraTrackingDemocratization/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/CameraTracking_Democratisation_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ContentARCs/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content%20ARCsPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content%20ARCsPres.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DANTE-AD/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DANTE-AD/assets/DANTE-ADPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DANTE-AD/assets/DANTE-ADPoster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/assets/MMKM_Del_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/assets/MMKM_Del_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Decorait/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Decorait/assets/CVMP_DECORAIT.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/FILS/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/FILS/assets/FILSPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/FILS/assets/FILS_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HelmetDetect/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HelmetDetect/assets/HelmetDetectPoster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HelmetDetect/assets/WillHorseDetectionCVMPPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Human-AI-Divergence/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Human-AI-Divergence/assets/Human-AI-Divergence-IJCV.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsPoster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsSpotlight.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretAQA/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/InterpretActions_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/IntrpretAQAPOwerpoint.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/IntrpretAQActionPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretActions/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/KatThesis/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/KatThesis/assets/Boetel-Azzinnaro_Thesis.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Multi-TAL/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization_SuppMat.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PDFed/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PDFed/assets/PDFed_CVMPPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/PLOT-TAL_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/PLOT-TAL_Pres.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/Plot-Tal_Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/Plot-Tal_Suppmat.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/RapidElephant/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/RedundEgoExo/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_ECCV2026.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification_POster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/SkelActRec/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec_supMat.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/TCPFlowLength/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/UILAQA/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/UILAQA/assets/UIL-AQA_IJCV.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/VisualFeats/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/VisualFeats/assets/SeeingJustEnoughPaper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/aladinnst/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/aladinnst/assets/ALADIN-NST_Self-supervised_disentangled_representation_learning_of_artistic_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/aladinnst/assets/aladinnst_poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/assets/images/GilbertThesis2009.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/dear/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/dear/assets/DEAR%20HCV%20Poster.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/dear/assets/dear_paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/diffnst/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/diffnst/assets/DIFF-NST_Diffusion_Interleaving_For_deFormable_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/edthesis/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/edthesis/assets/EdFish_Thesis.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ekila/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ekila/assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_Paper.pdf</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/ekila/assets/Ekila_Poster.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/gilbertines/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/aladinnst/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/aladinnst/assets/ALADIN-NST_Self-supervised_disentangled_representation_learning_of_artistic_Paper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/aladinnst/assets/aladinnst_poster.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/assets/images/GilbertThesis2009.pdf</loc>
+    <lastmod>2025-05-15</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/BBox/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/BBox/assets/bbox_poster.pdf</loc>
+    <lastmod>2024-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/BBox/assets/ECCV_2024_Outside_the_BBox_Camera_Ready.pdf</loc>
+    <lastmod>2024-07-25</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/BiScopeNet/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/BiScopeNet/assets/BiScopeNet_BMVC2026.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/CameraTrackingDemocratization/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/CameraTracking_Democratisation_Paper.pdf</loc>
+    <lastmod>2026-02-10</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ContentARCs/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content%20ARCsPaper.pdf</loc>
+    <lastmod>2025-07-12</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content%20ARCsPres.pdf</loc>
+    <lastmod>2025-07-12</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/cvmpUserIntent/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_CVMP2026_Paper.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/cvmpUserIntent/assets/UserIntent_CVMP2026_Poster.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DANTE-AD/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DANTE-AD/assets/DANTE-ADPaper.pdf</loc>
+    <lastmod>2025-05-05</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DANTE-AD/assets/DANTE-ADPoster.pdf</loc>
+    <lastmod>2025-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/dear/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/dear/assets/DEAR%20HCV%20Poster.pdf</loc>
+    <lastmod>2024-09-29</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/dear/assets/dear_paper.pdf</loc>
+    <lastmod>2024-09-29</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Decorait/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Decorait/assets/CVMP_DECORAIT.pdf</loc>
+    <lastmod>2024-05-07</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/assets/MMKM_Del_Paper.pdf</loc>
+    <lastmod>2025-07-16</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/DEL_ICCV/assets/MMKM_Del_Poster.pdf</loc>
+    <lastmod>2026-01-03</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/diffnst/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/diffnst/assets/DIFF-NST_Diffusion_Interleaving_For_deFormable_Paper.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/diffnst/assets/diffnst_pres.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/edthesis/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/edthesis/assets/EdFish_Thesis.pdf</loc>
+    <lastmod>2026-04-01</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ekila/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ekila/assets/Ekila_Poster.pdf</loc>
+    <lastmod>2024-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/ekila/assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_Paper.pdf</loc>
+    <lastmod>2024-05-09</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/FILS/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/FILS/assets/FILS_Poster.pdf</loc>
+    <lastmod>2024-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/FILS/assets/FILSPaper.pdf</loc>
+    <lastmod>2024-06-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/gilbertineweekendaway2024/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/gilbertineweekendaway2025/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/gilbertineweekendaway2026/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HelmetDetect/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HelmetDetect/assets/HelmetDetectPoster.pdf</loc>
+    <lastmod>2025-03-31</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HelmetDetect/assets/WillHorseDetectionCVMPPaper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Human-AI-Divergence/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Human-AI-Divergence/assets/Human-AI-Divergence-IJCV.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsPaper.pdf</loc>
+    <lastmod>2025-04-16</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsPoster.pdf</loc>
+    <lastmod>2025-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/HumanvsMachineMinds/assets/HumanvsMachineMindsSpotlight.pdf</loc>
+    <lastmod>2025-06-07</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretActions/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Paper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Poster.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretAQA/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/InterpretActions_Poster.pdf</loc>
+    <lastmod>2024-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/IntrpretAQActionPaper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/InterpretAQA/assets/IntrpretAQAPOwerpoint.pdf</loc>
+    <lastmod>2024-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/KatThesis/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/KatThesis/assets/Boetel-Azzinnaro_Thesis.pdf</loc>
+    <lastmod>2026-02-06</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/mofo/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/mofo/assets/MOFO_MOtion_FOcused_Self-Supervision_for_Video_Paper.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/mofo/assets/MOFO_MOtion_FOcused_Self-Supervision_for_Video_Poster.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/mofo/assets/MOFO_MOtion_FOcused_Self-Supervision_for_Video_SuppMat.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/monathesis/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/monathesis/assets/Revised_PhD_Thesis__Mona%202.pdf</loc>
+    <lastmod>2026-02-06</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Multi-TAL/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization_Poster.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Multi-TAL/assets/Multi_Resolution_Audio_Visual_Feature_Fusion_for_Temporal_Action_Localization_SuppMat.pdf</loc>
+    <lastmod>2024-05-08</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf-iccv/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf-iccv/assets/MultiNerf-Paper.pdf</loc>
+    <lastmod>2025-08-26</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf-iccv/assets/MultiNerf-Presentation.pdf</loc>
+    <lastmod>2026-02-06</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf/assets/MultiNerf-Paper.pdf</loc>
+    <lastmod>2025-03-31</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multinerf/assets/MultiNerf-Posterv1.pdf</loc>
+    <lastmod>2025-04-16</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multitwine/</loc>
-  </url>
-  <url>
-    <loc>https://andrewjohngilbert.github.io/multitwine/assets/MutitwinePoster.pdf</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/multitwine/assets/Mutitwine_Paper.pdf</loc>
+    <lastmod>2025-04-15</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/multitwine/assets/MutitwinePoster.pdf</loc>
+    <lastmod>2025-06-05</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/neat/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/neat/assets/NeAT_Neural_Artistic_Tracing_for_Beautiful_Style_Transfer_Paper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/neat/assets/neat_poster.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PDFed/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PDFed/assets/PDFed_CVMPPaper.pdf</loc>
+    <lastmod>2024-10-14</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/PLOT-TAL_Paper.pdf</loc>
+    <lastmod>2025-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/Plot-Tal_Poster.pdf</loc>
+    <lastmod>2025-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/PLOT-TAL_Pres.pdf</loc>
+    <lastmod>2026-02-06</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/PLOT-TAL/assets/Plot-Tal_Suppmat.pdf</loc>
+    <lastmod>2025-08-21</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/RapidElephant/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/RapidElephant/assets/BMSB2024.pdf</loc>
+    <lastmod>2024-06-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/RedundEgoExo/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/RedundEgoExo/assets/AdaMVS_ECCV2026.pdf</loc>
+    <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification.pdf</loc>
+    <lastmod>2024-05-09</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/Rethinking_genre/assets/icip21_ed_fish_rethinking_genre_classification_POster.pdf</loc>
+    <lastmod>2024-05-09</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/SkelActRec/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec_Paper.pdf</loc>
+    <lastmod>2026-01-03</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/SkelActRec/assets/SkelActRec_supMat.pdf</loc>
+    <lastmod>2026-01-03</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/soonthesis/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://andrewjohngilbert.github.io/soonthesis/assets/SoonYauCheong_Thesis.pdf</loc>
+    <lastmod>2026-04-01</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/TCPFlowLength/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/TCPFlowLength/assets/TCPFlowLength-Paper.pdf</loc>
+    <lastmod>2026-02-06</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/UILAQA/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/UILAQA/assets/UIL-AQA_IJCV.pdf</loc>
+    <lastmod>2026-01-03</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/VisualFeats/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewjohngilbert.github.io/VisualFeats/assets/SeeingJustEnoughPaper.pdf</loc>
+    <lastmod>2026-04-01</lastmod>
   </url>
 </urlset>
