@@ -27,13 +27,13 @@ Oberon Buckingham-West, Polly Dalton, Simon Hadfield, Andrew Gilbert, European C
 </p>
 Sadegh Rahmaniboldaji and Filip Rybansky and Anya Hurlbert and Quoc Vuong and Frank Guerin and Andrew Gilbert, International Journal of Computer Vision (IJCV), 2026
 
-### [FilmCam](https://yash-research.github.io/filmcam/)
+### [FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking](https://yash-research.github.io/filmcam/)
 <p align="left">
 <a href="https://yash-research.github.io/filmcam/">
-<img src="{{ site.baseurl }}/assets/images/filmcam_TeaserSmall.jpg" alt="Teaser figure for FilmCam" loading="lazy" width="400"/>
+<img src="{{ site.baseurl }}/assets/images/filmcam_TeaserSmall.jpg" alt="Teaser figure for FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking" loading="lazy" width="400"/>
 </a>
 </p>
-Yash Kulthe, Andrew Gilbert, John Collomosse, NeurIPS 2026
+Yash Kulthe, Shruti Agarwal, Vishal Asnani, Andrew Gilbert, John Collomosse, Conference on Neural Information Processing Systems (NeurIPS), 2026
 
 ### [Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition](https://andrewjohngilbert.github.io/BiScopeNet/)
 <p align="left">
@@ -98,6 +98,18 @@ Katharina Botel-Azzinnaro, Thesis, 2026
 </a>
 </p>
 Irene Muñoz López, Andrew Gilbert SMPTE Motion Imaging Journal, 2026
+
+**[BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback](https://arxiv.org/abs/2610.06972)**<br>
+Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert<br>
+arXiv preprint arXiv:2610.06972, 2026
+
+**[GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design](https://arxiv.org/abs/2609.02813)**<br>
+Adrienne Deganutti, Purvanshi Mehta, Simon Hadfield, Andrew Gilbert<br>
+arXiv preprint arXiv:2609.02813, 2026
+
+**[PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives](https://openaccess.thecvf.com/content/CVPR2026W/APAI/html/Balan_PRISM_Privacy-Preserving_Semantic_Discovery_Across_Sovereign_Image_Archives_CVPRW_2026_paper.html)**<br>
+Kar Balan, Tim Wood, Junaid Awan, Andrew Gilbert, John Collomosse<br>
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026
 
 ## 2025
 

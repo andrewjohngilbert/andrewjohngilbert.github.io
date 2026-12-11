@@ -31,10 +31,12 @@ He also serves on the [British Machine Vision Association (BMVA)](http://www.bmv
 
 
 ## Key achievements
-- Over 100 research papers, including at CVPR, ICCV, ECCV, NeurIPS and BMVC, and in the International Journal of Computer Vision.
-- Best Paper Award at CVMP 2023 for [DECORAIT](https://andrewjohngilbert.github.io/Decorait/), on giving creators control over AI training data.
-- Member of the [British Machine Vision Association (BMVA)](http://www.bmva.org/) Executive Committee.
-- Co-lead of the Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)).
+- **Research papers:** around 100, cited more than 2,800 times, at venues including CVPR, ICCV, ECCV, NeurIPS and BMVC, and in the International Journal of Computer Vision (IJCV).
+- **In 2026:** new papers at NeurIPS, ECCV and BMVC, and in IJCV.
+- **TotalCapture:** co-author of this widely used [dataset and method for 3D human pose estimation](https://cvssp.org/projects/totalcapture/TotalCapture/), cited more than 500 times.
+- **Best Paper Award:** CVMP 2023, for [DECORAIT](https://andrewjohngilbert.github.io/Decorait/), on giving creators control over AI training data.
+- **PhD supervision:** 14 alumni and six current [PhD students](/phd/).
+- **Leadership:** member of the [British Machine Vision Association (BMVA)](http://www.bmva.org/) Executive Committee, and co-lead of the Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)).
 
 
 ## Research
@@ -42,17 +44,23 @@ My group works on [video understanding and action recognition](/research/#video-
 
 ## Featured projects
 
-### [Human–AI Divergence in Ego-Centric Action Recognition](https://andrewjohngilbert.github.io/Human-AI-Divergence/)
-What do humans and AI models need to see to recognise an action?
+### [FiLM-CAM: Keyed Feature Modulation for Conditional-Access Watermarking](https://yash-research.github.io/filmcam/)
+**NeurIPS 2026.** An image watermark that can only be read or removed with the right secret key.
 
-### [Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition](https://andrewjohngilbert.github.io/BiScopeNet/)
-Can a video-language model tell what each hand is actually doing?
+### [Human–AI Divergence in Ego-Centric Action Recognition](https://andrewjohngilbert.github.io/Human-AI-Divergence/)
+**IJCV 2026.** What do humans and AI models need to see to recognise an action?
 
 ### [Moving Beyond More Views: Redundancy-Aware Ego–Exo Fusion for Proficiency Estimation](https://andrewjohngilbert.github.io/RedundEgoExo/)
-Are more camera views always better?
+**ECCV 2026.** Are more camera views always better when judging how skilled someone is?
+
+### [Sub-actions in Action: Text-Guided Hand-Role Alignment for Sub-Action Recognition](https://andrewjohngilbert.github.io/BiScopeNet/)
+**BMVC 2026.** Can a video-language model tell what each hand is actually doing?
 
 ### [UIL-AQA: Uncertainty-aware Clip-level Interpretable Action Quality Assessment](https://andrewjohngilbert.github.io/UILAQA/)
-Interpretable and uncertainty-aware scoring for long-term Action Quality Assessment (AQA).
+**IJCV 2025.** Scoring how well a long action is performed, and showing which moments shaped the score.
+
+### [Multitwine: Multi-Object Compositing with Text and Layout Control](https://andrewjohngilbert.github.io/multitwine/)
+**CVPR 2025.** Placing several objects into a scene together, guided by text and layout.
 
 ## PhD students
 I'm always looking for good PhD candidates. The [PhD opportunities page](/phd/) covers research areas, funding, how to enquire, and the group's current students and alumni.
