@@ -1,6 +1,7 @@
 ---
 title: Gilbertine Resources
 description: "Templates, guidance and resources for PhD students in the Gilbertine research group at the University of Surrey."
+top_bar: true
 ---
 
 <img src="gilbertinelogo/LogoSingleColour2026.png" alt="Gilbertines research group logo" width="360" style="max-width: 100%; height: auto;">
