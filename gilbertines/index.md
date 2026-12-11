@@ -72,5 +72,5 @@ Logos for presentations, posters and other group materials.
 - <a href="gilbertinelogo/LogoSingleColour2026.png" download>Single-colour logo (PNG)</a>
 - <a href="gilbertinelogo/LogoSingleColour2026_NoText.png" download>Single-colour logo without text (PNG)</a>
 - <a href="gilbertinelogo/LogoWhite2026.png" download>White logo (PNG)</a>
-- <a href="gilbertinelogo/AnimatedLogo2026.mov" download>Animated logo (MOV)</a>
+- <a href="gilbertinelogo/AnimattedLogo2026.mov" download>Animated logo (MOV)</a>
 - <a href="gilbertinelogo/ChatGPT%20Image%20Aug%2027%2C%202026%2C%2010_20_35%20AM.png" download>Additional group artwork (PNG)</a>
