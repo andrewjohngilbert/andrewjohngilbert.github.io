@@ -1,6 +1,6 @@
 ---
 title: Dr Andrew Gilbert
-image: /assets/images/andrew-gilbert-portrait.jpg
+image: /assets/images/andrew-gilbert-sharing.jpg
 top_bar: true
 ---
 

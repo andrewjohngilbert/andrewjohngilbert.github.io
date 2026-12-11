@@ -1,7 +1,7 @@
 ---
 title: Publications
 description: "Publications by Dr Andrew Gilbert, University of Surrey: papers on video understanding, action recognition, generative AI, content provenance and human pose estimation."
-image: /assets/images/andrew-gilbert-portrait.jpg
+image: /assets/images/andrew-gilbert-sharing.jpg
 top_bar: true
 ---
 

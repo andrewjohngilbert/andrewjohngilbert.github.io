@@ -1,7 +1,7 @@
 ---
 title: Research in Video Understanding and Generative AI
 description: "Dr Andrew Gilbert's research at the University of Surrey: video understanding, action recognition, audio description, controllable image generation and content provenance."
-image: /assets/images/andrew-gilbert-portrait.jpg
+image: /assets/images/andrew-gilbert-sharing.jpg
 top_bar: true
 ---
 
