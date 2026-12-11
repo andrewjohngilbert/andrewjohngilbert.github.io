@@ -118,6 +118,14 @@
   </header>
 
   <section class="section is-tight">
+    <div class="container question-banner">
+      <h2 class="title is-3">Can AI coach like an expert?</h2>
+      <p class="subtitle">Multimodal models tend to give generic advice because they infer it directly from pixels.</p>
+      <p><strong>BoT-Feedback gives the model measured evidence about how the body moves, then guides it through four reasoning steps.</strong></p>
+    </div>
+  </section>
+
+  <section class="section is-tight">
     <div class="container">
       <img src="figure.jpg" alt="Overview of BoT-Feedback. A Biomechanical Data Parser extracts and aligns motion descriptors from expert and student videos, which guide a four-stage reasoning process to evidence-grounded feedback." width="1600" height="557">
       <p class="figure-caption is-long">Overview of BoT-Feedback. A Biomechanical Data Parser extracts and aligns motion descriptors from expert and student videos, which guide a four-stage reasoning process to evidence-grounded feedback.</p>
@@ -133,7 +141,42 @@
     </div>
   </section>
 
-  <section class="section" id="BibTeX">
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">How it works</h2>
+      <div class="columns is-multiline">
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">1. Identify the action</h3><p>Compares the student and expert videos and names the action, which sets the context for what follows.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">2. Focus on body parts</h3><p>Selects the primary and secondary body regions that matter for that action.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">3. Analyse the movement</h3><p>Compares aligned measurements from the student and expert to find where they differ and why.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">4. Verify and give feedback</h3><p>Checks the advice against the video and the measurements before returning it.</p></div></div>
+      </div>
+      <div class="mt-6"></div>
+      <img src="descriptors.jpg" alt="The Biomechanical Data Parser turns a 3D skeleton into measurements such as joint angles, velocity, acceleration and torso twist." width="1600" height="728" loading="lazy">
+      <p class="figure-caption is-long">The Biomechanical Data Parser turns a 3D skeleton into measurements such as joint angles, velocity, acceleration and torso twist.</p>
+    </div>
+  </section>
+
+  <section class="section is-band">
+    <div class="container">
+      <h2 class="title is-3">Key results</h2>
+      <div class="columns is-multiline has-text-centered">
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">2.15 → 3.59</div><div class="result-label">average feedback score (out of 5) for Qwen3-VL-8B, without and with BoT-Feedback</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">57.3%</div><div class="result-label">of choices in a 15-person pilot study preferred BoT-Feedback overall</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">992</div><div class="result-label">student and teacher video pairs in the BiomAF benchmark, across six action categories</div></div></div>
+      </div>
+      <div class="content mt-5"><p>The paper reports higher average scores across the multimodal models tested, without retraining them. Analysing the movement data (step 3) is a major source of the gain. With heavy noise added to the skeletons, the average score for Qwen2.5-VL-7B was still 2.77, against 1.95 for the baseline. Scores come from an AI judge, which is why the pilot study with people was also run.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">Example feedback</h2>
+      <img src="examples.jpg" alt="Feedback for basketball, soccer and bouldering from two models, with and without BoT-Feedback, next to the expert’s own comments." width="1600" height="1168" loading="lazy">
+      <p class="figure-caption is-long">Feedback for basketball, soccer and bouldering from two models, with and without BoT-Feedback, next to the expert’s own comments.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="BibTeX">
     <div class="container">
       <h2 class="title is-3">BibTeX</h2>
       <div class="bibtex-wrap">

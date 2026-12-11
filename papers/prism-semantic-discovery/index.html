@@ -125,6 +125,14 @@
   </header>
 
   <section class="section is-tight">
+    <div class="container question-banner">
+      <h2 class="title is-3">Can you search an archive without seeing inside it?</h2>
+      <p class="subtitle">Image archives want to be discoverable, but sharing a collection for indexing can mean losing control of it.</p>
+      <p><strong>PRISM searches many separate archives in plain language, while the query stays encrypted and each collection stays with its owner.</strong></p>
+    </div>
+  </section>
+
+  <section class="section is-tight">
     <div class="container">
       <img src="figure.jpg" alt="The PRISM search protocol: feature extraction and indexing (green), encrypted query and similarity search (blue), score decryption (purple) and retrieval of the top results (orange)." width="1600" height="718">
       <p class="figure-caption is-long">The PRISM search protocol: feature extraction and indexing (green), encrypted query and similarity search (blue), score decryption (purple) and retrieval of the top results (orange).</p>
@@ -140,7 +148,40 @@
     </div>
   </section>
 
-  <section class="section" id="BibTeX">
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">How it works</h2>
+      <div class="columns is-multiline">
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">1. Encrypt the query</h3><p>The searcher’s text becomes a CLIP embedding, which is encrypted and sent to the archives.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">2. Compare while encrypted</h3><p>Each archive calculates similarity scores using homomorphic encryption, without seeing the query.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">3. Refine the search</h3><p>The searcher decrypts the scores and requests a closer search of the best-matching groups.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">4. Retrieve the matches</h3><p>Only the chosen items and their details, such as licensing, are requested from the owner.</p></div></div>
+      </div>
+      <div class="content mt-5"><p>Archives also shuffle the order of their items for every query, which helps to prevent someone reconstructing a collection through repeated searches.</p></div>
+    </div>
+  </section>
+
+  <section class="section is-band">
+    <div class="container">
+      <h2 class="title is-3">Key results</h2>
+      <div class="columns is-multiline has-text-centered">
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">745M</div><div class="result-label">images searched across 15 simulated archives</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">17.3 s</div><div class="result-label">average time per query at that scale</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">71.0%</div><div class="result-label">of test queries returned the right image first at that scale</div></div></div>
+      </div>
+      <div class="content mt-5"><p>On Flickr30k, MS-COCO and Pascal Sentences, encrypted search gave identical retrieval results to unencrypted search. Splitting a fixed 250M-image collection across more archives improved accuracy, from 68.2% with 3 archives to 75.8% with 20. At the largest scale, loading data took more time than the encrypted calculations.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">Balancing accuracy and speed</h2>
+      <img src="recall-latency.jpg" alt="Recall against search time on 250M images. Choosing groups by relative similarity (orange) finds more correct images than searching a fixed number of groups (blue) at around 10 to 11 seconds." width="1600" height="1075" loading="lazy">
+      <p class="figure-caption is-long">Recall against search time on 250M images. Choosing groups by relative similarity (orange) finds more correct images than searching a fixed number of groups (blue) at around 10 to 11 seconds.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="BibTeX">
     <div class="container">
       <h2 class="title is-3">BibTeX</h2>
       <div class="bibtex-wrap">

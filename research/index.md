@@ -38,6 +38,7 @@ Scoring how well an action is performed is harder than naming it, and a single s
 - **[UIL-AQA](https://andrewjohngilbert.github.io/UILAQA/):** scores long videos clip by clip and accounts for uncertainty in human judging.
 - **[Interpretable long-term action quality assessment](https://andrewjohngilbert.github.io/InterpretAQA/):** makes the contribution of each clip to the final score easier to interpret.
 - **[Redundancy-aware ego–exo fusion](https://andrewjohngilbert.github.io/RedundEgoExo/):** estimates proficiency by choosing the most informative camera views instead of using them all.
+- **[BoT-Feedback](/papers/bot-feedback/):** uses measurements of body movement to give specific, explainable coaching feedback.
 
 ## Audio description, accessibility and storytelling
 
@@ -56,6 +57,7 @@ Generative models are most useful to creative professionals when they can be dir
 - **[Thinking Outside the BBox](https://andrewjohngilbert.github.io/BBox/):** adds an object to an image without restricting the result to a drawn mask.
 - **[Camera motion control for video diffusion transformers](https://soon-yau.github.io/CameraMotionGuidance/):** improves how accurately generated video follows a requested camera path.
 - **[ViscoNet](https://soon-yau.github.io/visconet/):** controls the appearance of generated people using a reference image.
+- **[GDB-Reward](/papers/gdb-reward/):** uses design metrics to train better prompts for graphic design.
 - **[NeAT](https://andrewjohngilbert.github.io/neat/)** and **[DIFF-NST](https://andrewjohngilbert.github.io/diffnst/):** transfer artistic style between images, with DIFF-NST also adapting the shape of the content.
 
 ## Content provenance and creator rights
@@ -66,6 +68,7 @@ As generative AI learns from creative work, creators need ways to be credited, t
 - **[EKILA](https://andrewjohngilbert.github.io/ekila/):** traces and credits the training data behind an AI-generated image.
 - **[Content ARCs](https://andrewjohngilbert.github.io/ContentARCs/):** a framework for authenticity, rights and compensation in generative AI.
 - **[PDFed](https://andrewjohngilbert.github.io/PDFed/):** decentralised, privacy-aware training for image diffusion models.
+- **[PRISM](/papers/prism-semantic-discovery/):** searches separate image archives without revealing the query or the collections.
 - **[MultiNeRF](https://andrewjohngilbert.github.io/multinerf-iccv/)** and **[FiLM-CAM](https://yash-research.github.io/filmcam/):** watermarking for 3D scenes and for images.
 
 ## Performance capture and production

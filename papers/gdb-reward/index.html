@@ -118,6 +118,14 @@
   </header>
 
   <section class="section is-tight">
+    <div class="container question-banner">
+      <h2 class="title is-3">Can design metrics teach a model to design?</h2>
+      <p class="subtitle">Image generators make attractive pictures but often miss the brief: wrong text, wrong colours, missing elements.</p>
+      <p><strong>GDB-Reward turns design evaluation metrics into a training signal. It improves the prompts and leaves the image generator unchanged.</strong></p>
+    </div>
+  </section>
+
+  <section class="section is-tight">
     <div class="container">
       <img src="figure.jpg" alt="Overview of the method. A prompt policy turns a structured design into image-generation prompts, and GDB-Reward scores the results to improve the policy while the image generator stays frozen." width="1600" height="624">
       <p class="figure-caption is-long">Overview of the method. A prompt policy turns a structured design into image-generation prompts, and GDB-Reward scores the results to improve the policy while the image generator stays frozen.</p>
@@ -133,7 +141,39 @@
     </div>
   </section>
 
-  <section class="section" id="BibTeX">
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">What the reward measures</h2>
+      <div class="columns is-multiline">
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">Perceptual quality</h3><p>How good the design looks, and how close it is to the reference.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">Rendering fidelity</h3><p>Whether the text is readable and correct, and whether the colours match the specification.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">Spatial accuracy</h3><p>Whether the layout contains the right number of components.</p></div></div>
+        <div class="column is-half"><div class="feature-card"><h3 class="title is-4">Lightweight training</h3><p>Reinforcement learning updates only a small adapter (29.1M parameters) on the language model that writes the prompts.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-band">
+    <div class="container">
+      <h2 class="title is-3">Key results</h2>
+      <div class="columns is-multiline has-text-centered">
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">0.398 → 0.559</div><div class="result-label">composite score with FLUX.1-dev</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">0.560 → 0.647</div><div class="result-label">composite score with FLUX.2-dev</div></div></div>
+        <div class="column is-one-third"><div class="feature-card"><div class="result-number">0.446 → 0.643</div><div class="result-label">text accuracy with FLUX.1-dev</div></div></div>
+      </div>
+      <div class="content mt-5"><p>With better prompts alone, FLUX.1-dev reaches about the same composite score as the untrained FLUX.2-dev baseline. Fine-tuning the image generator directly scored below the baseline on both. The composite score uses the same metrics as training, so the paper also tests separately whether designs keep their original intent. That was largely preserved, although one of the five intent measures (G-Eval) fell from 65.0 to 61.6 with FLUX.2-dev. Experiments use the LICA benchmark, with 911 layouts for training and 100 for testing.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title is-3">Example designs</h2>
+      <img src="results.jpg" alt="Designs from GDB-Reward (ours), the ground truth and the baseline, all using FLUX.1-dev, compared on rendering fidelity, perceptual quality and spatial accuracy." width="1600" height="788" loading="lazy">
+      <p class="figure-caption is-long">Designs from GDB-Reward (ours), the ground truth and the baseline, all using FLUX.1-dev, compared on rendering fidelity, perceptual quality and spatial accuracy.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="BibTeX">
     <div class="container">
       <h2 class="title is-3">BibTeX</h2>
       <div class="bibtex-wrap">

@@ -99,17 +99,29 @@ Katharina Botel-Azzinnaro, Thesis, 2026
 </p>
 Irene Muñoz López, Andrew Gilbert SMPTE Motion Imaging Journal, 2026
 
-**[BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback](/papers/bot-feedback/)**<br>
-Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert<br>
-arXiv preprint arXiv:2610.06972, 2026
+### [BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback](/papers/bot-feedback/)
+<p align="left">
+<a href="/papers/bot-feedback/">
+<img src="{{ site.baseurl }}/assets/images/bot-feedback_TeaserSmall.jpg" alt="Teaser figure for BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback" loading="lazy" width="400"/>
+</a>
+</p>
+Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, arXiv preprint arXiv:2610.06972, 2026
 
-**[GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design](/papers/gdb-reward/)**<br>
-Adrienne Deganutti, Purvanshi Mehta, Simon Hadfield, Andrew Gilbert<br>
-arXiv preprint arXiv:2609.02813, 2026
+### [GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design](/papers/gdb-reward/)
+<p align="left">
+<a href="/papers/gdb-reward/">
+<img src="{{ site.baseurl }}/assets/images/gdb-reward_TeaserSmall.jpg" alt="Teaser figure for GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design" loading="lazy" width="400"/>
+</a>
+</p>
+Adrienne Deganutti, Purvanshi Mehta, Simon Hadfield, Andrew Gilbert, arXiv preprint arXiv:2609.02813, 2026
 
-**[PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives](/papers/prism-semantic-discovery/)**<br>
-Kar Balan, Tim Wood, Junaid Awan, Andrew Gilbert, John Collomosse<br>
-IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026
+### [PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives](/papers/prism-semantic-discovery/)
+<p align="left">
+<a href="/papers/prism-semantic-discovery/">
+<img src="{{ site.baseurl }}/assets/images/prism-semantic-discovery_TeaserSmall.jpg" alt="Teaser figure for PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives" loading="lazy" width="400"/>
+</a>
+</p>
+Kar Balan, Tim Wood, Junaid Awan, Andrew Gilbert, John Collomosse, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026
 
 ## 2025
 
