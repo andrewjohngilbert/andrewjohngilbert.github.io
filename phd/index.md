@@ -7,7 +7,7 @@ top_bar: true
 
 # PhD opportunities in computer vision and machine learning
 
-I'm Andrew Gilbert, an Associate Professor in Machine Learning at the University of Surrey. I supervise PhD students working on how machines understand, describe and create video and images, often with creative and industry partners, and I'm always looking for good candidates.
+I'm Andrew Gilbert, an Associate Professor in Computer Vision and Machine Learning at the University of Surrey. I supervise PhD students working on how machines understand, describe and create video and images, often with creative and industry partners, and I'm always looking for good candidates.
 
 ## Research areas
 
@@ -28,7 +28,7 @@ If you are an exceptional candidate from outside the UK, please still email me. 
 
 ## How to enquire
 
-[Email me](mailto:andrew.gilbert@surrey.ac.uk) to discuss opportunities. It helps to say which research area interests you, what you have worked on so far, and how you expect to be funded.
+[Email me](mailto:a.gilbert@surrey.ac.uk) to discuss opportunities. It helps to say which research area interests you, what you have worked on so far, and how you expect to be funded.
 
 ## What to expect
 
@@ -46,15 +46,15 @@ The group also goes on a [yearly weekend away](/#gilbertine-weekend-away).
 - [Oberon Buckingham-West](https://www.linkedin.com/in/oberon-dsbw) - Adaptive Game Engines for Personalised Learning 2024
 - [Adrienne Deganutti](https://www.linkedin.com/in/adrienne-deganutti-bb28031b6/) - Long Term Video Captioning 2023
 - [Xu Dong](https://www.linkedin.com/in/xudong-442302166/) - Group Activity Recognition in Video 2023
-- [Sadegh Rahmani](https://www.linkedin.com/in/sadegh-rahmani-002b6398) - Human Inspired Video Understanding 2023
 
 
 ## PhD alumni
+- [Sadegh Rahmani](https://www.linkedin.com/in/sadegh-rahmani-002b6398) - Human Inspired Video Understanding 2023
 - [Tony Orme](https://www.linkedin.com/in/tonyorme/) - Temporal Prediction of IP packets in network switches - 2019
 - [Kar Balan](https://www.linkedin.com/in/kar-balan/) - Decentralized virtual content Understanding for Blockchain - 2021
 - [Mona Ahmadian](https://www.linkedin.com/in/mona-ahmadian-57853521a/) - Self-Supervised Audio Visual Video Understanding 2022
 - [Katharina Botel-Azzinnaro](https://www.linkedin.com/in/katharinabotelazzinnaro/) - No Anchor, No Trust: Inference Journalism and the Empathy–Ethics Paradox in AI Nonfiction 2021
-- [Gemma Canet Tarrés](https://www.linkedin.com/in/gemmacanettarres/) - Levering Multimodality for Controllable Image Generation 2021
+- [Gemma Canet Tarrés](https://www.linkedin.com/in/gemmacanettarres/) - Leveraging Multimodality for Controllable Image Generation 2021
 - [Soon Yau](https://www.linkedin.com/in/soonyau/) - Text to Storyboard generation - 2021
 - [Ed Fish](https://ed-fish.github.io/) - Advancing Efficiency and Accessibility in Multimodal Video Understanding with Deep Learning - 2019
 - [Dan Ruta](https://danruta.co.uk/) - Exploring and understanding fine-grained style - 2019

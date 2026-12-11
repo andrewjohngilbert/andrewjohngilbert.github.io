@@ -5,21 +5,21 @@ top_bar: true
 ---
 
 # Dr Andrew Gilbert
-### Associate Professor in Machine Learning, University of Surrey
+### Associate Professor in Computer Vision and Machine Learning, University of Surrey
 
 I build AI that understands video: what people are doing, how well they are doing it, and how to describe it. My research is in machine learning, computer vision and multimodal AI.
 
-<a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+<a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:a.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 {: .button-row}
 
 <p style="display:flex; gap:2%; max-width:1040px;">
-  <img src="{{ site.baseurl }}/assets/images/andrew-gilbert-homepage.jpg" alt="Dr Andrew Gilbert, Associate Professor in Machine Learning" width="533" height="355" style="flex:1.5014 1 0; min-width:0; width:0; height:auto; align-self:flex-start;"/>
+  <img src="{{ site.baseurl }}/assets/images/andrew-gilbert-homepage.jpg" alt="Dr Andrew Gilbert, Associate Professor in Computer Vision and Machine Learning" width="533" height="355" style="flex:1.5014 1 0; min-width:0; width:0; height:auto; align-self:flex-start;"/>
   <img src="{{ site.baseurl }}/assets/images/research-group-dinner.jpg" alt="Dr Andrew Gilbert's research group at a group dinner" width="1200" height="675" style="flex:1.7778 1 0; min-width:0; width:0; height:auto; align-self:flex-start;"/>
 </p>
 
 ## Biography
 
-Dr Andrew Gilbert is an Associate Professor in Machine Learning at the University of Surrey. His [research](/research/) is in artificial intelligence and computer vision, and focuses on video understanding: recognising actions, judging how well they are performed, and describing what happens over time. He works with multimodal learning, vision-language models and generative models, with an emphasis on AI systems that people can interpret.
+Dr Andrew Gilbert is an Associate Professor in Computer Vision and Machine Learning at the University of Surrey. His [research](/research/) is in artificial intelligence and computer vision, and focuses on video understanding: recognising actions, judging how well they are performed, and describing what happens over time. He works with multimodal learning, vision-language models and generative models, with an emphasis on AI systems that people can interpret.
 
 His background is in engineering and computer vision. He has a BEng in Electronic Engineering and a PhD in Computer Vision, both from the University of Surrey, and spent nearly ten years as a researcher in Surrey's Centre for Vision, Speech and Signal Processing (CVSSP).
 
@@ -58,7 +58,7 @@ Interpretable and uncertainty-aware scoring for long-term Action Quality Assessm
 I'm always looking for good PhD candidates. The [PhD opportunities page](/phd/) covers research areas, funding, how to enquire, and the group's current students and alumni.
 
 ## Contact Me
-Interested in collaborating or pursuing a PhD? [Email me](mailto:andrew.gilbert@surrey.ac.uk) to discuss opportunities.
+Interested in collaborating or pursuing a PhD? [Email me](mailto:a.gilbert@surrey.ac.uk) to discuss opportunities.
 
 ## Gilbertine Lab Files
 <p align="left">

@@ -75,4 +75,4 @@ As generative AI learns from creative work, creators need ways to be credited, t
 
 ## Work with me
 
-If you'd like to collaborate, [email me](mailto:andrew.gilbert@surrey.ac.uk). If you're considering a PhD, see [PhD opportunities](/phd/).
+If you'd like to collaborate, [email me](mailto:a.gilbert@surrey.ac.uk). If you're considering a PhD, see [PhD opportunities](/phd/).
