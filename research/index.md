@@ -7,7 +7,7 @@ top_bar: true
 
 # Research in video understanding and generative AI
 
-My research is in computer vision, generative modelling and multimodal learning, with a focus on AI systems that people can interpret and use. Much of it is done with creative practitioners and industry partners through the [Centre for Creative Arts and Technologies (C-CATS)](https://c-cats.ac/) at the University of Surrey.
+My research is in machine learning and computer vision, with a focus on AI that understands video and that people can interpret. It covers action recognition, multimodal learning and generative models. Film, television and games often provide the data and test cases, through partnerships at the [Centre for Creative Arts and Technologies (C-CATS)](https://c-cats.ac/).
 
 The projects below are a selection, grouped by topic. The [publications page](/publications/) has the full list.
 
