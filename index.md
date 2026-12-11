@@ -12,9 +12,9 @@ I build AI that understands video: what people are doing, how well they are doin
 <a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 {: .button-row}
 
-<p align="left">
-  <img src="{{ site.baseurl }}/assets/images/andrew-gilbert-homepage.jpg" alt="Dr Andrew Gilbert, Associate Professor in Machine Learning" style="display:inline-block; width:48%; max-width:500px; margin-right:2%; vertical-align:top;"/>
-  <img src="{{ site.baseurl }}/assets/images/EdDinner.jpg" alt="Dr. Andrew Gilbert's research group at a pub meal" loading="lazy" style="display:inline-block; width:48%; max-width:500px; vertical-align:top;"/>
+<p style="display:flex; gap:2%; max-width:1040px;">
+  <img src="{{ site.baseurl }}/assets/images/andrew-gilbert-homepage.jpg" alt="Dr Andrew Gilbert, Associate Professor in Machine Learning" width="533" height="355" style="flex:1.5014 1 0; min-width:0; width:0; height:auto; align-self:flex-start;"/>
+  <img src="{{ site.baseurl }}/assets/images/research-group.jpg" alt="Dr Andrew Gilbert's research group sharing a Christmas lunch in the lab" width="1200" height="675" style="flex:1.7778 1 0; min-width:0; width:0; height:auto; align-self:flex-start;"/>
 </p>
 
 ## Biography
