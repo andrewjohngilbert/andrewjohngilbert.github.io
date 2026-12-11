@@ -339,27 +339,27 @@ Kar Balan, Shruti Agarwal, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collo
 
 ## 2022
 
-**SVS: Adversarial refinement for sparse novel view synthesis**<br>
+**[SVS: Adversarial refinement for sparse novel view synthesis](https://arxiv.org/abs/2211.07301)**<br>
 VM González, A Gilbert, G Phillipson, S Jolly, S Hadfield<br>
 arXiv preprint arXiv:2211.07301, 2022
 
-**Hypernst: Hyper-networks for neural style transfer**<br>
+**[Hypernst: Hyper-networks for neural style transfer](https://arxiv.org/abs/2208.04807)**<br>
 D Ruta, A Gilbert, S Motiian, B Faieta, Z Lin, J Collomosse<br>
 European Conference on Computer Vision, 201-217, 2022
 
-**StyleBabel: artistic style tagging and captioning**<br>
+**[StyleBabel: artistic style tagging and captioning](https://doi.org/10.1007/978-3-031-20074-8_13)**<br>
 D Ruta, A Gilbert, P Aggarwal, N Marri, A Kale, J Briggs, C Speed, H Jin, ...<br>
 European Conference on Computer Vision, 219-236, 2022
 
-**Two-Stream Transformer Architecture for Long Form Video Understanding**<br>
+**[Two-Stream Transformer Architecture for Long Form Video Understanding](https://arxiv.org/abs/2208.01753)**<br>
 E Fish, J Weinbren, A Gilbert<br>
 British Machine Vision Conference (BMVC), 2022
 
-**SaiNet: Stereo aware inpainting behind objects with generative networks**<br>
+**[SaiNet: Stereo aware inpainting behind objects with generative networks](https://arxiv.org/abs/2205.07014)**<br>
 VM González, A Gilbert, G Phillipson, S Jolly, S Hadfield<br>
 arXiv preprint arXiv:2205.07014, 2022
 
-**Kpe: Keypoint pose encoding for transformer-based image generation**<br>
+**[Kpe: Keypoint pose encoding for transformer-based image generation](https://arxiv.org/abs/2203.04907)**<br>
 SY Cheong, A Mustafa, A Gilbert<br>
 arXiv preprint arXiv:2203.04907, 2022
 
@@ -373,47 +373,47 @@ arXiv preprint arXiv:2203.04907, 2022
 </p>
 Ed Fish, Jon Weinbren, Andrew Gilbert, IEEE International Conference on Image Processing (ICIP), 2021
 
-**Neural architecture search for deep image prior**<br>
+**[Neural architecture search for deep image prior](https://arxiv.org/abs/2001.04776)**<br>
 K Ho, A Gilbert, H Jin, J Collomosse<br>
 Computers & graphics 98, 188-196, 2021
 
-**Human-like Relational Models for Activity Recognition in Video**<br>
+**[Human-like Relational Models for Activity Recognition in Video](https://arxiv.org/abs/2107.05319)**<br>
 J Chrol-Cannon, A Gilbert, R Lazic, A Madhusoodanan, F Guerin<br>
 arXiv preprint arXiv:2107.05319, 2021
 
-**ALADIN: All Layer Adaptive Instance Normalization for Fine-grained Style Similarity**<br>
+**[ALADIN: All Layer Adaptive Instance Normalization for Fine-grained Style Similarity](https://arxiv.org/abs/2103.09776)**<br>
 D Ruta, S Motiian, B Faieta, Z Lin, H Jin, A Filipkowski, A Gilbert, ...<br>
 arXiv preprint arXiv:2103.09776, 2021
 
 ## 2019
 
-**Semantic estimation of 3d body shape and pose using minimal cameras**<br>
+**[Semantic estimation of 3d body shape and pose using minimal cameras](https://arxiv.org/abs/1908.03030)**<br>
 A Gilbert, M Trumble, A Hilton, J Collomosse<br>
 arXiv preprint arXiv:1908.03030, 2019
 
-**Fusing visual and inertial sensors with semantics for 3d human pose estimation**<br>
+**[Fusing visual and inertial sensors with semantics for 3d human pose estimation](https://doi.org/10.1007/s11263-018-1118-y)**<br>
 A Gilbert, M Trumble, C Malleson, A Hilton, J Collomosse<br>
 International Journal of Computer Vision 127, 381-397, 2019
 
-**Automatic image annotation at ImageCLEF**<br>
+**[Automatic image annotation at ImageCLEF](https://doi.org/10.1007/978-3-030-22948-1_11)**<br>
 J Wang, A Gilbert, B Thomee, M Villegas<br>
 Information Retrieval Evaluation in a Changing World: Lessons Learned from …, 2019
 
 ## 2018
 
-**Inpainting of wide-baseline multiple viewpoint video**<br>
+**[Inpainting of wide-baseline multiple viewpoint video](https://doi.org/10.1109/tvcg.2018.2889297)**<br>
 A Gilbert, M Trumble, A Hilton, J Collomosse<br>
 IEEE Transactions on Visualization and Computer Graphics 26 (7), 2417-2428, 2018
 
-**Deep autoencoder for combined human pose estimation and body model upscaling**<br>
+**[Deep autoencoder for combined human pose estimation and body model upscaling](https://arxiv.org/abs/1807.01511)**<br>
 M Trumble, A Gilbert, A Hilton, J Collomosse<br>
 Proceedings of the European Conference on Computer Vision (ECCV), 784-800, 2018
 
-**Volumetric performance capture from minimal camera viewpoints**<br>
+**[Volumetric performance capture from minimal camera viewpoints](https://arxiv.org/abs/1807.01950)**<br>
 A Gilbert, M Volino, J Collomosse, A Hilton<br>
 Proceedings of the European Conference on Computer Vision (ECCV), 566-581, 2018
 
-**Disentangling structure and aesthetics for style-aware image completion**<br>
+**[Disentangling structure and aesthetics for style-aware image completion](https://doi.org/10.1109/cvpr.2018.00198)**<br>
 A Gilbert, J Collomosse, H Jin, B Price<br>
 Proceedings of the IEEE Conference on Computer Vision and Pattern …, 2018
 
@@ -422,133 +422,133 @@ Proceedings of the IEEE Conference on Computer Vision and Pattern …, 2018
 ### [Total capture: 3d human pose estimation fusing video and inertial sensors](https://cvssp.org/projects/totalcapture/TotalCapture/)
 M Trumble, A Gilbert, C Malleson, A Hilton, J Collomosse. Proceedings of 28th British Machine Vision Conference, 1-13, 2017
 
-**Image and video mining through online learning**<br>
+**[Image and video mining through online learning](https://arxiv.org/abs/1609.02770)**<br>
 A Gilbert, R Bowden<br>
 Computer Vision and Image Understanding 158, 72-84, 2017
 
-**Guided optimisation through classification and regression for hand pose estimation**<br>
+**[Guided optimisation through classification and regression for hand pose estimation](https://doi.org/10.1016/j.cviu.2016.11.005)**<br>
 P Krejov, A Gilbert, R Bowden<br>
 Computer Vision and Image Understanding 155, 124-138, 2017
 
-**Real-time Full-Body Motion Capture from Video and IMUs**<br>
+**[Real-time Full-Body Motion Capture from Video and IMUs](https://doi.org/10.1109/3dv.2017.00058)**<br>
 C Malleson, A Gilbert, M Trumble, J Collomosse, A Hilton<br>
 2017
 
 ## 2016
 
-**Deep convolutional networks for marker-less human pose estimation from multiple views**<br>
+**[Deep convolutional networks for marker-less human pose estimation from multiple views](https://doi.org/10.1145/2998559.2998565)**<br>
 M Trumble, A Gilbert, A Hilton, J Collomosse<br>
 Proceedings of the 13th European conference on visual media production (CVMP …, 2016
 
-**Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task.**<br>
+**[Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task.](https://ceur-ws.org/Vol-1609/16090254.pdf)**<br>
 A Gilbert, L Piras, J Wang, F Yan, A Ramisa, E Dellandrea, ...<br>
 CLEF (Working Notes), 254-278, 2016
 
-**Learning Markerless human pose estimation from multiple viewpoint video**<br>
+**[Learning Markerless human pose estimation from multiple viewpoint video](https://doi.org/10.1007/978-3-319-49409-8_70)**<br>
 M Trumble, A Gilbert, A Hilton, J Collomosse<br>
 Computer Vision–ECCV 2016 Workshops: Amsterdam, The Netherlands, October 8 …, 2016
 
-**Learning multi-class discriminative patterns using episode-trees**<br>
+**[Learning multi-class discriminative patterns using episode-trees](https://openresearch.surrey.ac.uk/esploro/outputs/conferencePresentation/Learning-multi-class-discriminative-patterns-using-episode-trees/99514739702346)**<br>
 RB Eng Jon Ong, Nicolas Pugeault, Andrew Gilbert<br>
 IARIA, 2016
 
 ## 2015
 
-**Geometric Mining: Scaling Geometric Hashing to Large Datasets**<br>
+**[Geometric Mining: Scaling Geometric Hashing to Large Datasets](https://doi.org/10.1109/iccvw.2015.135)**<br>
 A Gilbert, R Bowden<br>
 3rd Workshop on Web-scale Vision and Social Media (VSM), at ICCV 2015, 2015
 
-**Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task.**<br>
+**[Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task.](https://ceur-ws.org/Vol-1391/inv-pap6-CR.pdf)**<br>
 A Gilbert, L Piras, J Wang, F Yan, E Dellandrea, RJ Gaizauskas, ...<br>
 CLEF (Working Notes), 2015
 
-**Combining discriminative and model based approaches for hand pose estimation**<br>
+**[Combining discriminative and model based approaches for hand pose estimation](https://doi.org/10.1109/fg.2015.7163141)**<br>
 P Krejov, A Gilbert, R Bowden<br>
 2015 11th IEEE international conference and workshops on automatic face and …, 2015
 
-**Data mining for action recognition**<br>
+**[Data mining for action recognition](https://doi.org/10.1007/978-3-319-16814-2_19)**<br>
 A Gilbert, R Bowden<br>
 Computer Vision--ACCV 2014: 12th Asian Conference on Computer Vision …, 2015
 
-**General overview of ImageCLEF at the CLEF 2015 labs**<br>
+**[General overview of ImageCLEF at the CLEF 2015 labs](https://doi.org/10.1007/978-3-319-24027-5_45)**<br>
 M Villegas, H Müller, A Gilbert, L Piras, J Wang, K Mikolajczyk, ...<br>
 Experimental IR Meets Multilinguality, Multimodality, and Interaction: 6th …, 2015
 
 ## 2014
 
-**Capturing relative motion and finding modes for action recognition in the wild**<br>
+**[Capturing relative motion and finding modes for action recognition in the wild](https://doi.org/10.1016/j.cviu.2014.04.005)**<br>
 O Oshin, A Gilbert, R Bowden<br>
 Computer Vision and Image Understanding 125, 155-171, 2014
 
-**A multitouchless interface: expanding user interaction**<br>
+**[A multitouchless interface: expanding user interaction](https://doi.org/10.1109/mcg.2014.44)**<br>
 P Krejov, A Gilbert, R Bowden<br>
 IEEE computer graphics and applications 34 (3), 40-48, 2014
 
 ## 2012
 
-**Meeting in the Middle: A top-down and bottom-up approach to detect pedestrians**<br>
+**[Meeting in the Middle: A top-down and bottom-up approach to detect pedestrians](https://openresearch.surrey.ac.uk/esploro/outputs/conferencePresentation/Meeting-in-the-Middle-A-top-down/99512309002346)**<br>
 A Shaukat, A Gilbert, D Windridge, R Bowden<br>
 Proceedings of the 21st International Conference on Pattern Recognition …, 2012
 
-**A picture is worth a thousand tags: automatic web based image tag expansion**<br>
+**[A picture is worth a thousand tags: automatic web based image tag expansion](https://doi.org/10.1007/978-3-642-37444-9_35)**<br>
 A Gilbert, R Bowden<br>
 Asian Conference on Computer Vision, 447-460, 2012
 
-**Data fusion in ubiquitous networked robot systems for urban services**<br>
+**[Data fusion in ubiquitous networked robot systems for urban services](https://doi.org/10.1007/s12243-012-0311-1)**<br>
 L Merino, A Gilbert, J Capitán, R Bowden, J Illingworth, A Ollero<br>
 annals of telecommunications-annales des télécommunications 67, 355-375, 2012
 
 ## 2011
 
-**igroup: Weakly supervised image and video grouping**<br>
+**[igroup: Weakly supervised image and video grouping](https://doi.org/10.1109/iccv.2011.6126493)**<br>
 A Gilbert, R Bowden<br>
 2011 International Conference on Computer Vision, 2166-2173, 2011
 
-**Push and Pull: Iterative grouping of media**<br>
+**[Push and Pull: Iterative grouping of media](https://doi.org/10.5244/c.25.66)**<br>
 A Gilbert, R Bowden<br>
 British Machine Vision Conference 2011, 2011
 
-**There is more than one way to get out of a car: Automatic Mode Finding for Action Recognition in the Wild**<br>
+**[There is more than one way to get out of a car: Automatic Mode Finding for Action Recognition in the Wild](https://doi.org/10.1007/978-3-642-21257-4_6)**<br>
 O Oshin, A Gilbert, R Bowden<br>
 Iberian Conference on Pattern Recognition and Image Analysis, 41-48, 2011
 
-**Visualisation and prediction of conversation interest through mined social signals**<br>
+**[Visualisation and prediction of conversation interest through mined social signals](https://doi.org/10.1109/fg.2011.5771380)**<br>
 D Okwechime, EJ Ong, A Gilbert, R Bowden<br>
 2011 IEEE International Conference on Automatic Face & Gesture Recognition …, 2011
 
-**Capturing the relative distribution of features for action recognition**<br>
+**[Capturing the relative distribution of features for action recognition](https://doi.org/10.1109/fg.2011.5771382)**<br>
 O Oshin, A Gilbert, R Bowden<br>
 2011 IEEE International Conference on Automatic Face & Gesture Recognition …, 2011
 
-**Social interactive human video synthesis**<br>
+**[Social interactive human video synthesis](https://doi.org/10.1007/978-3-642-19315-6_20)**<br>
 D Okwechime, EJ Ong, A Gilbert, R Bowden<br>
 Computer Vision–ACCV 2010: 10th Asian Conference on Computer Vision …, 2011
 
 ## 2010
 
-**Action recognition using mined hierarchical compound features**<br>
+**[Action recognition using mined hierarchical compound features](https://doi.org/10.1109/tpami.2010.144)**<br>
 A Gilbert, J Illingworth, R Bowden<br>
 IEEE Transactions on Pattern Analysis and Machine Intelligence 33 (5), 883-897, 2010
 
-**Decentralized sensor fusion for ubiquitous networking robotics in urban areas**<br>
+**[Decentralized sensor fusion for ubiquitous networking robotics in urban areas](https://doi.org/10.3390/s100302274)**<br>
 A Sanfeliu, J Andrade-Cetto, M Barbosa, R Bowden, J Capitán, ...<br>
 Sensors 10 (3), 2274-2314, 2010
 
-**Learning to recognise spatio-temporal interest points**<br>
+**[Learning to recognise spatio-temporal interest points](https://doi.org/10.4018/978-1-60566-900-7.ch002)**<br>
 OT Oshin, A Gilbert, J Illingworth, R Bowden<br>
 Machine Learning for Human Motion Analysis: Theory and Practice, 14-30, 2010
 
 ## 2009
 
-**Fast realistic multi-action recognition using mined dense spatio-temporal features**<br>
+**[Fast realistic multi-action recognition using mined dense spatio-temporal features](https://doi.org/10.1109/iccv.2009.5459335)**<br>
 A Gilbert, J Illingworth, R Bowden<br>
 2009 IEEE 12th international conference on computer vision, 925-931, 2009
 
-**Accurate fusion of robot, camera and wireless sensors for surveillance applications**<br>
+**[Accurate fusion of robot, camera and wireless sensors for surveillance applications](https://doi.org/10.1109/iccvw.2009.5457462)**<br>
 A Gilbert, J Illingworth, R Bowden, J Capitan, L Merino<br>
 2009 IEEE 12th International Conference on Computer Vision Workshops, ICCV …, 2009
 
-**Action recognition using randomised ferns**<br>
+**[Action recognition using randomised ferns](https://doi.org/10.1109/iccvw.2009.5457657)**<br>
 O Oshin, A Gilbert, J Illingworth, R Bowden<br>
 2009 IEEE 12th International Conference on Computer Vision Workshops, ICCV …, 2009
 
@@ -562,28 +562,20 @@ O Oshin, A Gilbert, J Illingworth, R Bowden<br>
 </p>
 Doctoral Thesis for PhD in Computer Vision of Andrew Gilbert, University of Surrey, 2008
 
-**Incremental, scalable tracking of objects inter camera**<br>
+**[Incremental, scalable tracking of objects inter camera](https://doi.org/10.1016/j.cviu.2007.06.005)**<br>
 A Gilbert, R Bowden<br>
 Computer Vision and Image Understanding 111 (1), 43-58, 2008
 
-**Scalable and adaptable tracking of humans in multiple camera systems**<br>
-A Gilbert<br>
-PQDT-UK & Ireland, 2008
-
-**Scale invariant action recognition using compound features mined from dense spatio-temporal corners**<br>
+**[Scale invariant action recognition using compound features mined from dense spatio-temporal corners](https://doi.org/10.1007/978-3-540-88682-2_18)**<br>
 A Gilbert, J Illingworth, R Bowden<br>
 Computer Vision–ECCV 2008: 10th European Conference on Computer Vision …, 2008
 
 ## 2006
 
-**Tracking objects across uncalibrated arbitrary topology camera networks**<br>
+**[Tracking objects across uncalibrated arbitrary topology camera networks](https://doi.org/10.1049/pbpc005e_ch6)**<br>
 R Bowden, A Gilbert, P KaewTraKulPong<br>
 Intelligent Distributed Video Surveillance Systems, 157-182, 2006
 
-**Poster Session II-Tracking and Motion-Tracking Objects Across Cameras by Incrementally Learning Inter-camera Colour Calibration and Patterns of Activity**<br>
-A Gilbert, R Bowden<br>
-Lecture Notes in Computer Science 3952, 125-136, 2006
-
-**Tracking objects across cameras by incrementally learning inter-camera colour calibration and patterns of activity**<br>
+**[Tracking objects across cameras by incrementally learning inter-camera colour calibration and patterns of activity](https://doi.org/10.1007/11744047_10)**<br>
 A Gilbert, R Bowden<br>
 Computer Vision–ECCV 2006: 9th European Conference on Computer Vision, Graz …
