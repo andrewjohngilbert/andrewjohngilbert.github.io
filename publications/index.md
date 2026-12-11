@@ -99,15 +99,15 @@ Katharina Botel-Azzinnaro, Thesis, 2026
 </p>
 Irene Muñoz López, Andrew Gilbert SMPTE Motion Imaging Journal, 2026
 
-**[BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback](https://arxiv.org/abs/2610.06972)**<br>
+**[BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback](/papers/bot-feedback/)**<br>
 Xu Dong, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert<br>
 arXiv preprint arXiv:2610.06972, 2026
 
-**[GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design](https://arxiv.org/abs/2609.02813)**<br>
+**[GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design](/papers/gdb-reward/)**<br>
 Adrienne Deganutti, Purvanshi Mehta, Simon Hadfield, Andrew Gilbert<br>
 arXiv preprint arXiv:2609.02813, 2026
 
-**[PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives](https://openaccess.thecvf.com/content/CVPR2026W/APAI/html/Balan_PRISM_Privacy-Preserving_Semantic_Discovery_Across_Sovereign_Image_Archives_CVPRW_2026_paper.html)**<br>
+**[PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives](/papers/prism-semantic-discovery/)**<br>
 Kar Balan, Tim Wood, Junaid Awan, Andrew Gilbert, John Collomosse<br>
 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2026
 

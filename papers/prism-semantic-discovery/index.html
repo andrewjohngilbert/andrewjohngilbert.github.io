@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives</title>
+  <meta name="description" content="Media provenance standards are increasingly used to express ownership and licensing conditions for images. Yet discovery within sovereign image archives remains largely centralised, often requiring data aggregation or exposure of proprietary collections.">
+  <meta name="author" content="Kar Balan, Tim Wood, Junaid Awan, Andrew Gilbert, John Collomosse">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/">
+  <meta property="og:title" content="PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives">
+  <meta property="og:description" content="Media provenance standards are increasingly used to express ownership and licensing conditions for images. Yet discovery within sovereign image archives remains largely centralised, often requiring data aggregation or exposure of proprietary collections.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="718">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives">
+  <meta name="citation_author" content="Kar Balan">
+  <meta name="citation_author" content="Tim Wood">
+  <meta name="citation_author" content="Junaid Awan">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/prism-semantic-discovery.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kar Balan"
+      },
+      {
+        "@type": "Person",
+        "name": "Tim Wood"
+      },
+      {
+        "@type": "Person",
+        "name": "Junaid Awan"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2026",
+    "url": "https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/",
+    "description": "Media provenance standards are increasingly used to express ownership and licensing conditions for images. Yet discovery within sovereign image archives remains largely centralised, often requiring data aggregation or exposure of proprietary collections.",
+    "image": "https://andrewjohngilbert.github.io/papers/prism-semantic-discovery/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops"
+    },
+    "sameAs": "https://openaccess.thecvf.com/content/CVPR2026W/APAI/html/Balan_PRISM_Privacy-Preserving_Semantic_Discovery_Across_Sovereign_Image_Archives_CVPRW_2026_paper.html"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="https://andrewjohngilbert.github.io/assets/paper-pages/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="https://andrewjohngilbert.github.io/assets/paper-pages/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/kar-balan/">Kar Balan</a><sup>1</sup>,</span>
+        <span class="author-block">Tim Wood<sup>2</sup>,</span>
+        <span class="author-block">Junaid Awan<sup>1</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse">John Collomosse</a><sup>1,3</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> DECaDE, University of Surrey</span>
+        <span><sup>2</sup> Digital Catapult</span>
+        <span><sup>3</sup> Adobe Research</span>
+      </div>
+      <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026 Workshops</p>
+      <div class="publication-links">
+        <a class="button" href="prism-semantic-discovery.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://openaccess.thecvf.com/content/CVPR2026W/APAI/html/Balan_PRISM_Privacy-Preserving_Semantic_Discovery_Across_Sovereign_Image_Archives_CVPRW_2026_paper.html" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>CVF Open Access</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="The PRISM search protocol: feature extraction and indexing (green), encrypted query and similarity search (blue), score decryption (purple) and retrieval of the top results (orange)." width="1600" height="718">
+      <p class="figure-caption is-long">The PRISM search protocol: feature extraction and indexing (green), encrypted query and similarity search (blue), score decryption (purple) and retrieval of the top results (orange).</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>Media provenance standards are increasingly used to express ownership and licensing conditions for images. Yet discovery within sovereign image archives remains largely centralised, often requiring data aggregation or exposure of proprietary collections. We introduce PRISM, a decentralised, privacy-preserving infrastructure for cross-silo semantic discovery via natural-language image search. PRISM enables clients to query distributed image databases without revealing query contents, while archive owners retain confidentiality over their underlying full datasets. By combining vision–language (CLIP) embeddings with homomorphic encryption, approximate semantic similarity is computed across silos without exposing embeddings, intermediate scores, or archive contents—revealing only the items explicitly retrieved to the client. We implement and evaluate PRISM at scale using Recap-DataComp-1B, and demonstrate that encrypted decentralised semantic search achieves accuracy parity with plaintext retrieval with strong confidentiality guarantees.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Balan2026PrismSemantic,
+  author    = {Kar Balan and Tim Wood and Junaid Awan and Andrew Gilbert and John Collomosse},
+  title     = {PRISM: Privacy-Preserving Semantic Discovery Across Sovereign Image Archives},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  year      = {2026}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fprism-semantic-discovery%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fprism-semantic-discovery%2F&amp;text=PRISM%3A%20Privacy-Preserving%20Semantic%20Discovery%20Across%20Sovereign%20Image%20Archives" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

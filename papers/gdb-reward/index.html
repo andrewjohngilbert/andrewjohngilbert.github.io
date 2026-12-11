@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design</title>
+  <meta name="description" content="Text-to-image models excel at natural image synthesis but struggle with graphic design, where success depends on satisfying precise constraints on typography, layout, color, and visual communication.">
+  <meta name="author" content="Adrienne Deganutti, Purvanshi Mehta, Simon Hadfield, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/gdb-reward/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/gdb-reward/">
+  <meta property="og:title" content="GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design">
+  <meta property="og:description" content="Text-to-image models excel at natural image synthesis but struggle with graphic design, where success depends on satisfying precise constraints on typography, layout, color, and visual communication.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/gdb-reward/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="624">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design">
+  <meta name="citation_author" content="Adrienne Deganutti">
+  <meta name="citation_author" content="Purvanshi Mehta">
+  <meta name="citation_author" content="Simon Hadfield">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_arxiv_id" content="2609.02813">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/gdb-reward/gdb-reward.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Adrienne Deganutti"
+      },
+      {
+        "@type": "Person",
+        "name": "Purvanshi Mehta"
+      },
+      {
+        "@type": "Person",
+        "name": "Simon Hadfield"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2026",
+    "url": "https://andrewjohngilbert.github.io/papers/gdb-reward/",
+    "description": "Text-to-image models excel at natural image synthesis but struggle with graphic design, where success depends on satisfying precise constraints on typography, layout, color, and visual communication.",
+    "image": "https://andrewjohngilbert.github.io/papers/gdb-reward/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "arXiv"
+    },
+    "sameAs": "https://arxiv.org/abs/2609.02813"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="https://andrewjohngilbert.github.io/assets/paper-pages/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="https://andrewjohngilbert.github.io/assets/paper-pages/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/adrienne-deganutti-bb28031b6/">Adrienne Deganutti</a><sup>1,2</sup>,</span>
+        <span class="author-block">Purvanshi Mehta<sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/simon-hadfield">Simon Hadfield</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> Lica World</span>
+        <span><sup>2</sup> University of Surrey</span>
+      </div>
+      <p class="venue">arXiv preprint, 2026</p>
+      <div class="publication-links">
+        <a class="button" href="gdb-reward.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://arxiv.org/abs/2609.02813" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-arxiv" aria-hidden="true"></i></span><span>arXiv</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="Overview of the method. A prompt policy turns a structured design into image-generation prompts, and GDB-Reward scores the results to improve the policy while the image generator stays frozen." width="1600" height="624">
+      <p class="figure-caption is-long">Overview of the method. A prompt policy turns a structured design into image-generation prompts, and GDB-Reward scores the results to improve the policy while the image generator stays frozen.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>Text-to-image models excel at natural image synthesis but struggle with graphic design, where success depends on satisfying precise constraints on typography, layout, color, and visual communication. While prompt optimization offers an attractive alternative to expensive diffusion model fine-tuning, learning prompts for frozen image generators requires informative reward functions despite the entirely non-differentiable generation process. Reinforcement learning does not require differentiable objectives; it requires only scalar rewards capable of ranking candidate outputs. This raises a simple question: can design evaluation metrics themselves become reinforcement learning rewards? Our central contribution is GDB-Reward, a framework that systematically transforms heterogeneous graphic design evaluation metrics into a unified reinforcement learning reward. Experiments demonstrate that GDB-Reward provides an effective optimization objective, substantially improving adherence to the design specification in perceptual quality, rendering fidelity, and spatial accuracy while keeping the image generator entirely frozen. More broadly, our results demonstrate that heterogeneous, non-differentiable evaluation metrics can move beyond passive benchmarking to become effective optimization objectives for reinforcement learning in domains where differentiable supervision is unavailable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@misc{Deganutti2026GdbReward,
+  author    = {Adrienne Deganutti and Purvanshi Mehta and Simon Hadfield and Andrew Gilbert},
+  title     = {GDB-Reward: From Evaluation Metrics to Training Rewards for Graphic Design},
+  note      = {arXiv:2609.02813},
+  year      = {2026}
+}</code></pre>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fgdb-reward%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fgdb-reward%2F&amp;text=GDB-Reward%3A%20From%20Evaluation%20Metrics%20to%20Training%20Rewards%20for%20Graphic%20Design" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>
