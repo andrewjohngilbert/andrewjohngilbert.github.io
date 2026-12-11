@@ -51,7 +51,7 @@ Sadegh Rahmaniboldaji and Filip Rybansky and Quoc Vuong and Frank Guerin and And
 </p>
 Xu Dong and Wanqing Li and Anthony Adeyemi-Ejeye and Andrew Gilbert, European Conference on Computer Vision (ECCV), 2026
 
-### [Generative Data Augmentation for Skeleton Action Recognition](https://andrewjohngilbert.github.io/SkelActRec)
+### [Generative Data Augmentation for Skeleton Action Recognition](https://andrewjohngilbert.github.io/SkelActRec/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/SkelActRec/">
 <img src="{{ site.baseurl }}/assets/images/SkelActRec-Teaser.jpg" alt="Teaser figure for Generative Data Augmentation for Skeleton Action Recognition" loading="lazy" width="400"/>
@@ -247,25 +247,25 @@ Gemma C Tarrés, Zhe Lin, Zhifei Zhang, Jianming Zhang, Yizhi Song, Dan Ruta, An
 </p>
 Soon Cheong, Armin Mustafa, Andrew Gilbert, European Conference of Computer Vision 2024, FashionAI: Exploring the intersection of Fashion and Artificial Intelligence for reshaping the Industry, 2024
 
-### [Diff-nst: Diffusion interleaving for deformable neural style transfer](https://andrewjohngilbert.github.io/diffnst)
+### [Diff-nst: Diffusion interleaving for deformable neural style transfer](https://andrewjohngilbert.github.io/diffnst/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/diffnst">
+<a href="https://andrewjohngilbert.github.io/diffnst/">
 <img src="{{ site.baseurl }}/assets/images/diffnst_teaser.jpg" alt="Teaser figure for Diff-nst: Diffusion interleaving for deformable neural style transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Dan Ruta, Gemma C Tarrés, Andrew Gilbert, Eli Shechtman, Nick Kolkin, John Collomosse, European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024
 
-### [Aladin-nst: Self-supervised disentangled representation learning of artistic style through neural style transfer](https://andrewjohngilbert.github.io/aladinnst)
+### [Aladin-nst: Self-supervised disentangled representation learning of artistic style through neural style transfer](https://andrewjohngilbert.github.io/aladinnst/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/aladinnst">
+<a href="https://andrewjohngilbert.github.io/aladinnst/">
 <img src="{{ site.baseurl }}/assets/images/aladinnst_teaser.png" alt="Teaser figure for Aladin-nst: Self-supervised disentangled representation learning of artistic style through neural style transfer" loading="lazy" width="400"/>
 </a>
 </p>
 Dan Ruta, Gemma Canet Tarres, Alexander Black, Andrew Gilbert, John Collomosse, European Conference of Computer Vision 2024, Vision for Art (VISART VII) Workshop, 2024
 
-### [NeAT: Neural Artistic Tracing for Beautiful Style Transfer](https://andrewjohngilbert.github.io/neat)
+### [NeAT: Neural Artistic Tracing for Beautiful Style Transfer](https://andrewjohngilbert.github.io/neat/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/neat">
+<a href="https://andrewjohngilbert.github.io/neat/">
 <img src="{{ site.baseurl }}/assets/images/neat_teaser.jpg" alt="Teaser figure for NeAT: Neural Artistic Tracing for Beautiful Style Transfer" loading="lazy" width="400"/>
 </a>
 </p>
@@ -329,9 +329,9 @@ Soon Cheong, Armin Mustafa, Andrew Gilbert, ICCVWS'23 2nd computer vision for Me
 </p>
 Kar Balan, Alex Black, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collomosse. The 20th ACM SIGGRAPH European Conference on Visual Media Production (CVMP'23), 2023 - Best Paper
 
-### [Ekila: synthetic media provenance and attribution for generative art](https://andrewjohngilbert.github.io/ekila)
+### [Ekila: synthetic media provenance and attribution for generative art](https://andrewjohngilbert.github.io/ekila/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/ekila">
+<a href="https://andrewjohngilbert.github.io/ekila/">
 <img src="{{ site.baseurl }}/assets/images/Ekila_teaser.png" alt="Teaser figure for Ekila: synthetic media provenance and attribution for generative art" loading="lazy" width="400"/>
 </a>
 </p>
@@ -365,9 +365,9 @@ arXiv preprint arXiv:2203.04907, 2022
 
 ## 2021
 
-### [Rethinking genre classification with fine grained semantic clustering](https://andrewjohngilbert.github.io/Rethinking_genre)
+### [Rethinking genre classification with fine grained semantic clustering](https://andrewjohngilbert.github.io/Rethinking_genre/)
 <p align="left">
-<a href="https://andrewjohngilbert.github.io/Rethinking_genre">
+<a href="https://andrewjohngilbert.github.io/Rethinking_genre/">
 <img src="{{ site.baseurl }}/assets/images/RethinkingGenre_teaser.png" alt="Teaser figure for Rethinking genre classification with fine grained semantic clustering" loading="lazy" width="400"/>
 </a>
 </p>
