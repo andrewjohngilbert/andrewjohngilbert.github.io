@@ -1,5 +1,5 @@
-/* Shared design for Andrew Gilbert's project pages.
-   The same file is used in every paper repository: edit one copy, then copy it to the others. */
+/* Shared design for all of Andrew Gilbert's paper pages.
+   This is the only copy: every paper page loads it from here, so one edit updates them all. */
 :root {
   --ink: #363636;
   --muted: #5a5a5a;

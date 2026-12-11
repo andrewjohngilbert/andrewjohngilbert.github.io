@@ -1,4 +1,4 @@
-// Shared by every project page: "Copy BibTeX" and "Copy link" buttons.
+// The only copy, loaded by every paper page: "Copy BibTeX" and "Copy link" buttons.
 document.addEventListener('DOMContentLoaded', function () {
   function copy(button, text) {
     navigator.clipboard.writeText(text).then(function () {
