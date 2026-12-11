@@ -2,12 +2,10 @@
 title: Research in Video Understanding and Generative AI
 description: "Dr Andrew Gilbert's research at the University of Surrey: video understanding, action recognition, audio description, controllable image generation and content provenance."
 image: /assets/images/andrew-gilbert-portrait.jpg
+top_bar: true
 ---
 
 # Research in video understanding and generative AI
-
-[Home](/) [Research](/research/) [PhD Opportunities](/phd/) [Publications](/publications/) [Email](mailto:andrew.gilbert@surrey.ac.uk)
-{: .button-row .button-row-main}
 
 My research is in computer vision, generative modelling and multimodal learning, with a focus on AI systems that people can interpret and use. Much of it is done with creative practitioners and industry partners through the [Centre for Creative Arts and Technologies (C-CATS)](https://c-cats.ac/) at the University of Surrey.
 

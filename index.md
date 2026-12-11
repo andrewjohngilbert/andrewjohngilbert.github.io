@@ -1,6 +1,7 @@
 ---
 title: Dr Andrew Gilbert
 image: /assets/images/andrew-gilbert-portrait.jpg
+top_bar: true
 ---
 
 # Dr. Andrew Gilbert
@@ -14,9 +15,6 @@ Department of Music and Media, Faculty of Arts and Social Sciences, University o
 
 <a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 {: .button-row}
-
-[Biography](#biography-of-dr-andrew-gilbert---machine-learning-and-ai-research) [Research](/research/) [PhD Opportunities](/phd/) [Publications](/publications/) [Contact Me](#contact-me) [Weekend Away](#gilbertine-weekend-away)
-{: .button-row .button-row-main}
 
 <p align="left">
   <img src="{{ site.baseurl }}/assets/images/Andrew Gilbert-5518best.jpg" alt="Dr. Andrew Gilbert" loading="lazy" style="display:inline-block; width:48%; max-width:500px; margin-right:2%; vertical-align:top;"/>

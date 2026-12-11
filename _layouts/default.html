@@ -13,12 +13,14 @@
 
   <body>
 
-
-
+    <!-- TOP BAR: shown on pages with "top_bar: true" at the top of their .md file -->
+    {% if page.top_bar %}
+    {% include top-bar.html %}
+    {% else %}
     <!-- HEADER -->
     <div id="header_wrap" class="outer">
     </div>
-
+    {% endif %}
 
     <!-- NAVIGATION -->
 

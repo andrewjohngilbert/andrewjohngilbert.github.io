@@ -131,3 +131,52 @@
     outline-offset: 2px;
   }
 </style>
+
+<!-- Bar across the very top, matching the paper pages -->
+{% if page.top_bar %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;700&display=swap">
+<style>
+  .site-bar {
+    background: #ffffff;
+    border-bottom: 1px solid #dddddd;
+    font-family: 'Google Sans', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .site-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 11px 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 24px;
+  }
+  .site-bar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+  .site-bar a,
+  .site-bar a:visited {
+    color: #0056b3;
+    text-decoration: none;
+    text-shadow: none;
+  }
+  .site-bar a:hover {
+    color: #003d80;
+    text-decoration: underline;
+  }
+  .site-bar a:focus-visible {
+    outline: 3px solid #0056b3;
+    outline-offset: 3px;
+  }
+  .site-bar-inner > a {
+    font-weight: 700;
+  }
+  #main_content_wrap {
+    border-top: 0 !important; /* the theme draws a dark line here */
+  }
+</style>
+{% endif %}

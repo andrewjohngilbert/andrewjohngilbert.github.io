@@ -2,12 +2,10 @@
 title: PhD Opportunities in Computer Vision and Machine Learning
 description: "PhD supervision with Dr Andrew Gilbert at the University of Surrey in video understanding, generative AI, audio description, accessibility and games. Funding and how to enquire."
 image: /assets/images/Grad26KatMona.jpg
+top_bar: true
 ---
 
 # PhD opportunities in computer vision and machine learning
-
-[Home](/) [Research](/research/) [PhD Opportunities](/phd/) [Publications](/publications/) [Email](mailto:andrew.gilbert@surrey.ac.uk)
-{: .button-row .button-row-main}
 
 I'm Andrew Gilbert, an Associate Professor in Machine Learning at the University of Surrey. I supervise PhD students working on how machines understand, describe and create video and images, often with creative and industry partners, and I'm always looking for good candidates.
 
