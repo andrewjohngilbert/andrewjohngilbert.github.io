@@ -11,6 +11,14 @@ Papers and theses from Dr Andrew Gilbert and the Gilbertine research group, newe
 
 ## 2026
 
+### [Predicting Game Engine Interface Changes from User Intent](https://andrewjohngilbert.github.io/cvmpUserIntent/)
+<p align="left">
+<a href="https://andrewjohngilbert.github.io/cvmpUserIntent/">
+<img src="{{ site.baseurl }}/assets/images/UserIntent_TeaserSmall.jpg" alt="Teaser figure for Predicting Game Engine Interface Changes from User Intent" loading="lazy" width="400"/>
+</a>
+</p>
+Oberon Buckingham-West, Polly Dalton, Simon Hadfield, Andrew Gilbert, European Conference on Visual Media Production (CVMP), Short Paper, 2026
+
 ### [Human–AI Divergence in Ego-Centric Action Recognition](https://andrewjohngilbert.github.io/Human-AI-Divergence/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Human-AI-Divergence/">
