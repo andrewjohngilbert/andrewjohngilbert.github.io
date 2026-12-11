@@ -88,4 +88,4 @@ Working together is crucial for my lab and PhD students, so we go on a yearly tr
 
 
 ## Publications
-The [full publications list](/publications/) runs from 2006 to today, with links to papers and project pages.
+The [full publications list](/publications/) runs from 2005 to today, with links to papers and project pages.

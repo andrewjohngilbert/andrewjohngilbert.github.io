@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Markerless human pose estimation from multiple viewpoint video</title>
+  <meta name="description" content="We present a novel human performance capture technique capable of robustly estimating the pose (articulated joint positions) of a performer observed passively via multiple view-point video (MVV).">
+  <meta name="author" content="Matthew Trumble, Andrew Gilbert, Adrian Hilton, John Collomosse">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/">
+  <meta property="og:title" content="Learning Markerless human pose estimation from multiple viewpoint video">
+  <meta property="og:description" content="We present a novel human performance capture technique capable of robustly estimating the pose (articulated joint positions) of a performer observed passively via multiple view-point video (MVV).">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/figure.jpg">
+  <meta property="og:image:width" content="1165">
+  <meta property="og:image:height" content="280">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Learning Markerless human pose estimation from multiple viewpoint video">
+  <meta name="citation_author" content="Matthew Trumble">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Adrian Hilton">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2016">
+  <meta name="citation_conference_title" content="European Conference on Computer Vision (ECCV) Workshops">
+  <meta name="citation_doi" content="10.1007/978-3-319-49409-8_70">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/markerless-pose-multiple-viewpoint-video.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Learning Markerless human pose estimation from multiple viewpoint video",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Matthew Trumble"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Adrian Hilton"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2016",
+    "url": "https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/",
+    "description": "We present a novel human performance capture technique capable of robustly estimating the pose (articulated joint positions) of a performer observed passively via multiple view-point video (MVV).",
+    "image": "https://andrewjohngilbert.github.io/papers/markerless-pose-multiple-viewpoint-video/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "European Conference on Computer Vision (ECCV) Workshops"
+    },
+    "sameAs": "https://doi.org/10.1007/978-3-319-49409-8_70"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Learning Markerless human pose estimation from multiple viewpoint video</h1>
+      <div class="publication-authors">
+        <span class="author-block">Matthew Trumble,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/adrian-hilton">Adrian Hilton</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse">John Collomosse</a></span>
+      </div>
+      <p class="venue">European Conference on Computer Vision (ECCV) 2016 Workshops</p>
+      <div class="publication-links">
+        <a class="button" href="markerless-pose-multiple-viewpoint-video.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://doi.org/10.1007/978-3-319-49409-8_70" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>Published version</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="The volumetric pose descriptor and the convolutional network that learns from it." width="1165" height="280" style="max-height:460px; width:auto;">
+      <p class="figure-caption">The volumetric pose descriptor and the convolutional network that learns from it.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>We present a novel human performance capture technique capable of robustly estimating the pose (articulated joint positions) of a performer observed passively via multiple view-point video (MVV). An affine invariant pose descriptor is learned using a convolutional neural network (CNN) trained over volumetric data extracted from a MVV dataset of diverse human pose and appearance. A manifold embedding is learned via Gaussian Processes for the CNN descriptor and articulated pose spaces enabling regression and so estimation of human pose from MVV input. The learned descriptor and manifold are shown to generalise over a wide range of human poses, providing an efficient performance capture solution that requires no fiducials or other markers to be worn. The system is evaluated against ground truth joint configuration data from a commercial marker-based pose estimation system.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Trumble2016MarkerlessPose,
+  author    = {Matthew Trumble and Andrew Gilbert and Adrian Hilton and John Collomosse},
+  title     = {Learning Markerless human pose estimation from multiple viewpoint video},
+  booktitle = {European Conference on Computer Vision (ECCV) Workshops},
+  year      = {2016},
+  doi       = {10.1007/978-3-319-49409-8_70}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">This is the authors’ version. The published version, © Springer 2016, is available from the publisher.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fmarkerless-pose-multiple-viewpoint-video%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fmarkerless-pose-multiple-viewpoint-video%2F&amp;text=Learning%20Markerless%20human%20pose%20estimation%20from%20multiple%20viewpoint%20video" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

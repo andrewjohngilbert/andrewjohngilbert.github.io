@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iGroup: Weakly supervised image and video grouping</title>
+  <meta name="description" content="We present a generic, efficient and iterative algorithm for interactively clustering classes of images and videos.">
+  <meta name="author" content="Andrew Gilbert, Richard Bowden">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/">
+  <meta property="og:title" content="iGroup: Weakly supervised image and video grouping">
+  <meta property="og:description" content="We present a generic, efficient and iterative algorithm for interactively clustering classes of images and videos.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1269">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="iGroup: Weakly supervised image and video grouping">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Richard Bowden">
+  <meta name="citation_publication_date" content="2011">
+  <meta name="citation_conference_title" content="International Conference on Computer Vision (ICCV)">
+  <meta name="citation_doi" content="10.1109/iccv.2011.6126493">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/igroup-image-video-grouping.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "iGroup: Weakly supervised image and video grouping",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Richard Bowden"
+      }
+    ],
+    "datePublished": "2011",
+    "url": "https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/",
+    "description": "We present a generic, efficient and iterative algorithm for interactively clustering classes of images and videos.",
+    "image": "https://andrewjohngilbert.github.io/papers/igroup-image-video-grouping/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "International Conference on Computer Vision (ICCV)"
+    },
+    "sameAs": "https://doi.org/10.1109/iccv.2011.6126493"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">iGroup: Weakly supervised image and video grouping</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/richard-bowden">Richard Bowden</a></span>
+      </div>
+      <p class="venue">International Conference on Computer Vision (ICCV) 2011, 2166–2173</p>
+      <div class="publication-links">
+        <a class="button" href="igroup-image-video-grouping.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://doi.org/10.1109/iccv.2011.6126493" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>Published version</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="Example classes from the image dataset." width="1600" height="1269" style="max-height:460px; width:auto;">
+      <p class="figure-caption">Example classes from the image dataset.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>We present a generic, efficient and iterative algorithm for interactively clustering classes of images and videos. The approach moves away from the use of large hand labelled training datasets, instead allowing the user to find natural groups of similar content based upon a handful of “seed” examples. Two efficient data mining tools originally developed for text analysis; min-Hash and APriori are used and extended to achieve both speed and scalability on large image and video datasets. Inspired by the Bag-of-Words (BoW) architecture, the idea of an image signature is introduced as a simple descriptor on which nearest neighbour classification can be performed. The image signature is then dynamically expanded to identify common features amongst samples of the same class. The iterative approach uses APriori to identify common and distinctive elements of a small set of labelled true and false positive signatures. These elements are then accentuated in the signature to increase similarity between examples and “pull” positive classes together. By repeating this process, the accuracy of similarity increases dramatically despite only a few training examples, only 10% of the labelled groundtruth is needed, compared to other approaches. It is tested on two image datasets including the caltech101 dataset and on three state-of-the-art action recognition datasets. On the YouTube video dataset the accuracy increases from 72% to 97% using only 44 labelled examples from a dataset of over 1200 videos. The approach is both scalable and efficient, with an iteration on the full YouTube dataset taking around 1 minute on a standard desktop machine.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Gilbert2011IgroupImage,
+  author    = {Andrew Gilbert and Richard Bowden},
+  title     = {iGroup: Weakly supervised image and video grouping},
+  booktitle = {International Conference on Computer Vision (ICCV)},
+  year      = {2011},
+  doi       = {10.1109/iccv.2011.6126493}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">© 2011 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Figroup-image-video-grouping%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Figroup-image-video-grouping%2F&amp;text=iGroup%3A%20Weakly%20supervised%20image%20and%20video%20grouping" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

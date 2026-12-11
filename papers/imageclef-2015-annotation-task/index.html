@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task</title>
+  <meta name="description" content="The ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task was the fourth edition of a challenge aimed at developing more scalable image annotation systems.">
+  <meta name="author" content="Andrew Gilbert, Luca Piras, Josiah Wang, Fei Yan, Emmanuel Dellandrea, Robert Gaizauskas, Mauricio Villegas, Krystian Mikolajczyk">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/">
+  <meta property="og:title" content="Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task">
+  <meta property="og:description" content="The ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task was the fourth edition of a challenge aimed at developing more scalable image annotation systems.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="806">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Luca Piras">
+  <meta name="citation_author" content="Josiah Wang">
+  <meta name="citation_author" content="Fei Yan">
+  <meta name="citation_author" content="Emmanuel Dellandrea">
+  <meta name="citation_author" content="Robert Gaizauskas">
+  <meta name="citation_author" content="Mauricio Villegas">
+  <meta name="citation_author" content="Krystian Mikolajczyk">
+  <meta name="citation_publication_date" content="2015">
+  <meta name="citation_conference_title" content="CLEF Working Notes">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/imageclef-2015-annotation-task.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Luca Piras"
+      },
+      {
+        "@type": "Person",
+        "name": "Josiah Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Fei Yan"
+      },
+      {
+        "@type": "Person",
+        "name": "Emmanuel Dellandrea"
+      },
+      {
+        "@type": "Person",
+        "name": "Robert Gaizauskas"
+      },
+      {
+        "@type": "Person",
+        "name": "Mauricio Villegas"
+      },
+      {
+        "@type": "Person",
+        "name": "Krystian Mikolajczyk"
+      }
+    ],
+    "datePublished": "2015",
+    "url": "https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/",
+    "description": "The ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task was the fourth edition of a challenge aimed at developing more scalable image annotation systems.",
+    "image": "https://andrewjohngilbert.github.io/papers/imageclef-2015-annotation-task/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "CLEF Working Notes"
+    },
+    "sameAs": "https://ceur-ws.org/Vol-1391/inv-pap6-CR.pdf"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block">Luca Piras,</span>
+        <span class="author-block">Josiah Wang,</span>
+        <span class="author-block">Fei Yan,</span>
+        <span class="author-block">Emmanuel Dellandrea,</span>
+        <span class="author-block">Robert Gaizauskas,</span>
+        <span class="author-block">Mauricio Villegas,</span>
+        <span class="author-block">Krystian Mikolajczyk</span>
+      </div>
+      <p class="venue">CLEF 2015 Working Notes</p>
+      <div class="publication-links">
+        <a class="button" href="imageclef-2015-annotation-task.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://ceur-ws.org/Vol-1391/inv-pap6-CR.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>Published version</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="Example images retrieved by a commercial search engine for “rainbow” and “sun”." width="1600" height="806" style="max-height:460px; width:auto;">
+      <p class="figure-caption">Example images retrieved by a commercial search engine for “rainbow” and “sun”.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>The ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task was the fourth edition of a challenge aimed at developing more scalable image annotation systems. In particular this year the focus of the three subtasks available to participants had the goal to develop techniques to allow computers to reliably describe images, localize the different concepts depicted in the images and generate a description of the scene. All three tasks use a single mixed modality data source of 500,000 web page items which included raw images, textual features obtained from the web pages on which the images appeared, as well as various visual features extracted from the images themselves. Unlike previous years the test set was also the training set and in this edition of the task hand-labelled data has been allowed. The images were obtained from the Web by querying popular image search engines. The development and subtasks 1 and 2 test sets were both taken from the “training set” and had 1,979 and 3,070 samples, and the subtask 3 track had 500 and 450 samples. The 251 concepts this year were chosen to be visual objects that are localizable and that are useful for generating textual descriptions of visual content of images and were mined from the texts of our large database of image-webpage pairs. This year 14 groups participated in the task, submitting a total of 122 runs across the 3 subtasks and 11 of the participants also submitted working notes papers. This result is very positive, in fact if compared to the 11 participants and 58 submitted runs of the last year it is possible to see how the interest in this topic is still very high.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Gilbert2015Imageclef,
+  author    = {Andrew Gilbert and Luca Piras and Josiah Wang and Fei Yan and Emmanuel Dellandrea and Robert Gaizauskas and Mauricio Villegas and Krystian Mikolajczyk},
+  title     = {Overview of the ImageCLEF 2015 Scalable Image Annotation, Localization and Sentence Generation task},
+  booktitle = {CLEF Working Notes},
+  year      = {2015}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">Copyright remains with the authors.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fimageclef-2015-annotation-task%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fimageclef-2015-annotation-task%2F&amp;text=Overview%20of%20the%20ImageCLEF%202015%20Scalable%20Image%20Annotation%2C%20Localization%20and%20Sentence%20Generation%20task" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

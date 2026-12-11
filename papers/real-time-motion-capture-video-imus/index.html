@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real-time Full-Body Motion Capture from Video and IMUs</title>
+  <meta name="description" content="A real-time full-body motion capture system is presented which uses input from a sparse set of inertial measurement units (IMUs) along with images from two or more standard video cameras and requires no optical markers or specialized infra-red cameras.">
+  <meta name="author" content="Charles Malleson, Andrew Gilbert, Matthew Trumble, John Collomosse, Adrian Hilton">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/">
+  <meta property="og:title" content="Real-time Full-Body Motion Capture from Video and IMUs">
+  <meta property="og:description" content="A real-time full-body motion capture system is presented which uses input from a sparse set of inertial measurement units (IMUs) along with images from two or more standard video cameras and requires no optical markers or specialized infra-red cameras.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="374">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Real-time Full-Body Motion Capture from Video and IMUs">
+  <meta name="citation_author" content="Charles Malleson">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Matthew Trumble">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_author" content="Adrian Hilton">
+  <meta name="citation_publication_date" content="2017">
+  <meta name="citation_conference_title" content="International Conference on 3D Vision (3DV)">
+  <meta name="citation_doi" content="10.1109/3dv.2017.00058">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/real-time-motion-capture-video-imus.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Real-time Full-Body Motion Capture from Video and IMUs",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Charles Malleson"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Matthew Trumble"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      },
+      {
+        "@type": "Person",
+        "name": "Adrian Hilton"
+      }
+    ],
+    "datePublished": "2017",
+    "url": "https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/",
+    "description": "A real-time full-body motion capture system is presented which uses input from a sparse set of inertial measurement units (IMUs) along with images from two or more standard video cameras and requires no optical markers or specialized infra-red cameras.",
+    "image": "https://andrewjohngilbert.github.io/papers/real-time-motion-capture-video-imus/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "International Conference on 3D Vision (3DV)"
+    },
+    "sameAs": "https://doi.org/10.1109/3dv.2017.00058"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Real-time Full-Body Motion Capture from Video and IMUs</h1>
+      <div class="publication-authors">
+        <span class="author-block">Charles Malleson,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block">Matthew Trumble,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse">John Collomosse</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/adrian-hilton">Adrian Hilton</a></span>
+      </div>
+      <p class="venue">International Conference on 3D Vision (3DV) 2017</p>
+      <div class="publication-links">
+        <a class="button" href="real-time-motion-capture-video-imus.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="real-time-motion-capture-video-imus-slides.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><span>Presentation</span></a>
+        <a class="button" href="real-time-motion-capture-video-imus-poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
+        <a class="button" href="https://doi.org/10.1109/3dv.2017.00058" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>Published version</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="Selected frames from the outdoor capture results, with the solved skeleton overlaid." width="1600" height="374" style="max-height:460px; width:auto;">
+      <p class="figure-caption">Selected frames from the outdoor capture results, with the solved skeleton overlaid.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>A real-time full-body motion capture system is presented which uses input from a sparse set of inertial measurement units (IMUs) along with images from two or more standard video cameras and requires no optical markers or specialized infra-red cameras. A real-time optimization-based framework is proposed which incorporates constraints from the IMUs, cameras and a prior pose model. The combination of video and IMU data allows the full 6-DOF motion to be recovered including axial rotation of limbs and drift-free global position. The approach was tested using both indoor and outdoor captured data. The results demonstrate the effectiveness of the approach for tracking a wide range of human motion in real time in unconstrained indoor/outdoor scenes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Malleson2017RealTime,
+  author    = {Charles Malleson and Andrew Gilbert and Matthew Trumble and John Collomosse and Adrian Hilton},
+  title     = {Real-time Full-Body Motion Capture from Video and IMUs},
+  booktitle = {International Conference on 3D Vision (3DV)},
+  year      = {2017},
+  doi       = {10.1109/3dv.2017.00058}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Freal-time-motion-capture-video-imus%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Freal-time-motion-capture-video-imus%2F&amp;text=Real-time%20Full-Body%20Motion%20Capture%20from%20Video%20and%20IMUs" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

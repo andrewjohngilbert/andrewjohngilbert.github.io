@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task</title>
+  <meta name="description" content="Since 2010, ImageCLEF has run a scalable image annotation task, to promote research into the annotation of images using noisy web page data.">
+  <meta name="author" content="Andrew Gilbert, Luca Piras, Josiah Wang, Fei Yan, Arnau Ramisa, Emmanuel Dellandrea, Robert Gaizauskas, Mauricio Villegas, Krystian Mikolajczyk">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/">
+  <meta property="og:title" content="Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task">
+  <meta property="og:description" content="Since 2010, ImageCLEF has run a scalable image annotation task, to promote research into the annotation of images using noisy web page data.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/figure.jpg">
+  <meta property="og:image:width" content="675">
+  <meta property="og:image:height" content="466">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Luca Piras">
+  <meta name="citation_author" content="Josiah Wang">
+  <meta name="citation_author" content="Fei Yan">
+  <meta name="citation_author" content="Arnau Ramisa">
+  <meta name="citation_author" content="Emmanuel Dellandrea">
+  <meta name="citation_author" content="Robert Gaizauskas">
+  <meta name="citation_author" content="Mauricio Villegas">
+  <meta name="citation_author" content="Krystian Mikolajczyk">
+  <meta name="citation_publication_date" content="2016">
+  <meta name="citation_conference_title" content="CLEF Working Notes">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/imageclef-2016-annotation-task.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Luca Piras"
+      },
+      {
+        "@type": "Person",
+        "name": "Josiah Wang"
+      },
+      {
+        "@type": "Person",
+        "name": "Fei Yan"
+      },
+      {
+        "@type": "Person",
+        "name": "Arnau Ramisa"
+      },
+      {
+        "@type": "Person",
+        "name": "Emmanuel Dellandrea"
+      },
+      {
+        "@type": "Person",
+        "name": "Robert Gaizauskas"
+      },
+      {
+        "@type": "Person",
+        "name": "Mauricio Villegas"
+      },
+      {
+        "@type": "Person",
+        "name": "Krystian Mikolajczyk"
+      }
+    ],
+    "datePublished": "2016",
+    "url": "https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/",
+    "description": "Since 2010, ImageCLEF has run a scalable image annotation task, to promote research into the annotation of images using noisy web page data.",
+    "image": "https://andrewjohngilbert.github.io/papers/imageclef-2016-annotation-task/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "CLEF Working Notes"
+    },
+    "sameAs": "https://ceur-ws.org/Vol-1609/16090254.pdf"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block">Luca Piras,</span>
+        <span class="author-block">Josiah Wang,</span>
+        <span class="author-block">Fei Yan,</span>
+        <span class="author-block">Arnau Ramisa,</span>
+        <span class="author-block">Emmanuel Dellandrea,</span>
+        <span class="author-block">Robert Gaizauskas,</span>
+        <span class="author-block">Mauricio Villegas,</span>
+        <span class="author-block">Krystian Mikolajczyk</span>
+      </div>
+      <p class="venue">CLEF 2016 Working Notes, 254–278</p>
+      <div class="publication-links">
+        <a class="button" href="imageclef-2016-annotation-task.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="imageclef-2016-annotation-task-slides.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><span>Presentation</span></a>
+        <a class="button" href="https://ceur-ws.org/Vol-1609/16090254.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-link" aria-hidden="true"></i></span><span>Published version</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="An example image with its labelled and localised concepts." width="675" height="466" style="max-height:460px; width:auto;">
+      <p class="figure-caption">An example image with its labelled and localised concepts.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>Since 2010, ImageCLEF has run a scalable image annotation task, to promote research into the annotation of images using noisy web page data. It aims to develop techniques to allow computers to describe images reliably, localise different concepts depicted and generate descriptions of the scenes. The primary goal of the challenge is to encourage creative ideas of using web page data to improve image annotation. Three subtasks and two pilot teaser tasks were available to participants; all tasks use a single mixed modality data source of 510,123 web page items for both training and test. The dataset included raw images, textual features obtained from the web pages on which the images appeared, as well as extracted visual features. Extracted from the Web by querying popular image search engines, the dataset was formed. For the main subtasks, the development and test sets were both taken from the “training set”. For the teaser tasks, 200,000 web page items were reserved for testing, and a separate development set was provided. The 251 concepts were chosen to be visual objects that are localizable and that are useful for generating textual descriptions of the visual content of images and were mined from the texts of our extensive database of image-webpage pairs. This year seven groups participated in the task, submitting over 50 runs across all subtasks, and all participants also provided working notes papers. In general, the groups’ performance is impressive across the tasks, and there are interesting insights into these very relevant challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Gilbert2016Imageclef,
+  author    = {Andrew Gilbert and Luca Piras and Josiah Wang and Fei Yan and Arnau Ramisa and Emmanuel Dellandrea and Robert Gaizauskas and Mauricio Villegas and Krystian Mikolajczyk},
+  title     = {Overview of the ImageCLEF 2016 Scalable Concept Image Annotation Task},
+  booktitle = {CLEF Working Notes},
+  year      = {2016}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">Copyright remains with the authors.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fimageclef-2016-annotation-task%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fimageclef-2016-annotation-task%2F&amp;text=Overview%20of%20the%20ImageCLEF%202016%20Scalable%20Concept%20Image%20Annotation%20Task" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>

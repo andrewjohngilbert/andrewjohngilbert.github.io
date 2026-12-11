@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking</title>
+  <meta name="description" content="This paper presents a scalable solution to the problem of tracking objects across spatially separated, uncalibrated, non-overlapping cameras.">
+  <meta name="author" content="Andrew Gilbert, Richard Bowden">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/">
+  <meta property="og:title" content="Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking">
+  <meta property="og:description" content="This paper presents a scalable solution to the problem of tracking objects across spatially separated, uncalibrated, non-overlapping cameras.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/figure.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="854">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Richard Bowden">
+  <meta name="citation_publication_date" content="2005">
+  <meta name="citation_conference_title" content="British Machine Vision Conference (BMVC)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/incremental-modelling-camera-tracking.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Richard Bowden"
+      }
+    ],
+    "datePublished": "2005",
+    "url": "https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/",
+    "description": "This paper presents a scalable solution to the problem of tracking objects across spatially separated, uncalibrated, non-overlapping cameras.",
+    "image": "https://andrewjohngilbert.github.io/papers/incremental-modelling-camera-tracking/figure.jpg",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "British Machine Vision Conference (BMVC)"
+    }
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/images/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="../static/css/bulma.min.css">
+  <link rel="stylesheet" href="../static/css/project.css">
+  <script defer src="../static/js/fontawesome.all.min.js"></script>
+  <script defer src="../static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/richard-bowden">Richard Bowden</a></span>
+      </div>
+      <p class="venue">British Machine Vision Conference (BMVC) 2005</p>
+      <div class="publication-links">
+        <a class="button" href="incremental-modelling-camera-tracking.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container">
+      <img src="figure.jpg" alt="How the image blocks are split and refined over time." width="1600" height="854" style="max-height:460px; width:auto;">
+      <p class="figure-caption">How the image blocks are split and refined over time.</p>
+    </div>
+  </section>
+
+  <section class="section is-band" id="abstract">
+    <div class="container">
+      <h2 class="title is-3">Abstract</h2>
+      <div class="content">
+        <p>This paper presents a scalable solution to the problem of tracking objects across spatially separated, uncalibrated, non-overlapping cameras. Unlike other approaches this technique uses an incremental learning method to create the spatio-temporal links between cameras, and thus model the posterior probability distribution of these links. This can then be used with an appearance model of the object to track across cameras. It requires no calibration or batch preprocessing and becomes more accurate over time as evidence is accumulated.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Gilbert2005IncrementalModelling,
+  author    = {Andrew Gilbert and Richard Bowden},
+  title     = {Incremental Modelling of the Posterior Distribution of Objects for Inter and Intra Camera Tracking},
+  booktitle = {British Machine Vision Conference (BMVC)},
+  year      = {2005}
+}</code></pre>
+        <p class="author-note" style="margin-top:1.25rem;">Copyright remains with the authors.</p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fincremental-modelling-camera-tracking%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fpapers%2Fincremental-modelling-camera-tracking%2F&amp;text=Incremental%20Modelling%20of%20the%20Posterior%20Distribution%20of%20Objects%20for%20Inter%20and%20Intra%20Camera%20Tracking" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
+
+</body>
+</html>
