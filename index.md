@@ -4,14 +4,10 @@ image: /assets/images/andrew-gilbert-portrait.jpg
 top_bar: true
 ---
 
-# Dr. Andrew Gilbert
-### Exploring the intersection of AI, creativity, and human-centered design
+# Dr Andrew Gilbert
+### Associate Professor in Machine Learning, University of Surrey
 
-
-
-
-[<i class="fas fa-map-marker-alt"></i> Centre for Creative Arts and Technologies](https://c-cats.ac/)
-Department of Music and Media, Faculty of Arts and Social Sciences, University of Surrey
+I build AI that understands video: what people are doing, how well they are doing it, and how to describe it. My research is in machine learning, computer vision and multimodal AI.
 
 <a href="https://www.linkedin.com/in/andrew-gilbert-2197b7a9/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a> <a href="mailto:andrew.gilbert@surrey.ac.uk"><i class="fas fa-envelope"></i> Email</a> <a href="https://github.com/andrewjohngilbert" target="_blank"><i class="fab fa-github"></i> GitHub</a> <a href="https://scholar.google.com/citations?user=oLUdxEUAAAAJ" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 {: .button-row}
@@ -21,30 +17,30 @@ Department of Music and Media, Faculty of Arts and Social Sciences, University o
   <img src="{{ site.baseurl }}/assets/images/EdDinner.jpg" alt="Dr. Andrew Gilbert's research group at a pub meal" loading="lazy" style="display:inline-block; width:48%; max-width:500px; vertical-align:top;"/>
 </p>
 
-# Biography of Dr. Andrew Gilbert - Machine Learning and AI Research
+## Biography
+
+Dr Andrew Gilbert is an Associate Professor in Machine Learning at the University of Surrey. His [research](/research/) is in artificial intelligence and computer vision, and focuses on video understanding: recognising actions, judging how well they are performed, and describing what happens over time. He works with multimodal learning, vision-language models and generative models, with an emphasis on AI systems that people can interpret.
+
+His background is in engineering and computer vision. He has a BEng in Electronic Engineering and a PhD in Computer Vision, both from the University of Surrey, and spent nearly ten years as a researcher in Surrey's Centre for Vision, Speech and Signal Processing (CVSSP).
+
+His group's work includes [self-supervised learning from video](https://andrewjohngilbert.github.io/mofo/), [few-shot action localisation](https://andrewjohngilbert.github.io/PLOT-TAL/), [action quality assessment](https://andrewjohngilbert.github.io/UILAQA/), [long-form video captioning](https://andrewjohngilbert.github.io/DANTE-AD/), [video diffusion models](https://soon-yau.github.io/CameraMotionGuidance/) and [comparing how humans and AI recognise actions](https://andrewjohngilbert.github.io/Human-AI-Divergence/).
+
+Film, television and games often provide the data and the test cases for this work, because they are complex, real-world video that current AI still struggles to understand. He co-leads the Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)), applying this research with partners in the creative industries.
+
+He also serves on the [British Machine Vision Association (BMVA)](http://www.bmva.org/) Executive Committee, where he organises [national technical meetings](https://www.bmva.org/meetings) for the UK computer vision community.
 
 
-
-Dr Andrew Gilbert is an Associate Professor in Machine Learning at the University of Surrey, where he co-leads the interdisciplinary Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)). His [research](https://scholar.google.co.uk/citations?hl=en&user=oLUdxEUAAAAJ) lies at the intersection of computer vision, generative modelling, and multimodal learning, with a particular focus on building interpretable and human-centred AI systems. His work aims to develop machines that not only see and recognise the world, but also understand and creatively respond to it.
-
-Dr Gilbert has made significant contributions to the fields of video understanding, [long-form video captioning](https://andrewjohngilbert.github.io/DANTE-AD/), [visual style modelling](https://andrewjohngilbert.github.io/neat/), and [AI-driven story understanding](https://andrewjohngilbert.github.io/Rethinking_genre/). A distinctive feature of his research is its integration into the creative industries, applying technical advances to domains such as media production, [performance capture](https://cvssp.org/projects/totalcapture/TotalCapture/), and digital arts. From training models to [classify genre from movie trailers](https://andrewjohngilbert.github.io/Rethinking_genre/) to designing systems that can [generate synthetic images](https://andrewjohngilbert.github.io/multitwine/) and narrative content, his work consistently pushes the boundaries of how AI can support and enhance human creativity.
-
-He leads a [vibrant and diverse team](https://andrewjohngilbert.github.io/gilbertineweekendaway2026/) of PhD students, collaborating on cutting-edge projects in areas such as [self-supervised learning from video](https://andrewjohngilbert.github.io/mofo/), [video diffusion models](https://soon-yau.github.io/CameraMotionGuidance/), and multimodal scene understanding. Many of these projects are conducted in close partnership with creative practitioners, industry partners, and other academic disciplines, reflecting Dr Gilbert’s commitment to interdisciplinary and impact-driven research.
-
-In addition to his research leadership, Dr Gilbert is an active contributor to the UK computer vision community. He serves on the [British Machine Vision Association (BMVA)](http://www.bmva.org/) Executive Committee, where he organises [national technical meetings](https://www.bmva.org/meetings) to foster collaboration between academia and industry. Through this work, he helps shape the research agenda for future AI systems that are explainable, responsible, and aligned with human values.
+## Key achievements
+- Over 100 research papers, including at CVPR, ICCV, ECCV, NeurIPS and BMVC, and in the International Journal of Computer Vision.
+- Best Paper Award at CVMP 2023 for [DECORAIT](https://andrewjohngilbert.github.io/Decorait/), on giving creators control over AI training data.
+- Member of the [British Machine Vision Association (BMVA)](http://www.bmva.org/) Executive Committee.
+- Co-lead of the Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)).
 
 
-## Key Achievements
-- Co-leads the interdisciplinary Centre for Creative Arts and Technologies ([C-CATS](https://c-cats.ac/)).
-- Published over 100 research papers in top-tier conferences and journals.
-- Best Paper Award at CVMP 2023 for [DECORAIT](https://andrewjohngilbert.github.io/Decorait/).
-- Active contributor to the [British Machine Vision Association (BMVA)](http://www.bmva.org/).
+## Research
+My group works on [video understanding and action recognition](/research/#video-understanding-and-action-recognition), [human and machine perception](/research/#human-and-machine-perception), [action quality assessment](/research/#action-quality-and-skill-assessment), [controllable image and video generation](/research/#controllable-image-and-video-generation), [audio description](/research/#audio-description-accessibility-and-storytelling) and [content provenance](/research/#content-provenance-and-creator-rights). The [research page](/research/) has an overview of every area.
 
-
-# Research
-My group works on [video understanding](/research/#video-understanding-and-action-recognition), [audio description and accessibility](/research/#audio-description-accessibility-and-storytelling), [controllable image and video generation](/research/#controllable-image-and-video-generation) and [content provenance](/research/#content-provenance-and-creator-rights). The [research page](/research/) has an overview of every area.
-
-## Featured Projects
+## Featured projects
 
 ### [Human–AI Divergence in Ego-Centric Action Recognition](https://andrewjohngilbert.github.io/Human-AI-Divergence/)
 What do humans and AI models need to see to recognise an action?
@@ -58,7 +54,7 @@ Are more camera views always better?
 ### [UIL-AQA: Uncertainty-aware Clip-level Interpretable Action Quality Assessment](https://andrewjohngilbert.github.io/UILAQA/)
 Interpretable and uncertainty-aware scoring for long-term Action Quality Assessment (AQA).
 
-# PhD Students
+## PhD students
 I'm always looking for good PhD candidates. The [PhD opportunities page](/phd/) covers research areas, funding, how to enquire, and the group's current students and alumni.
 
 ## Contact Me
@@ -73,8 +69,8 @@ Interested in collaborating or pursuing a PhD? [Email me](mailto:andrew.gilbert@
 
 
 
-# Gilbertine Weekend Away
-Working together is crucial for my lab and PhD student, so we go on a yearly trip away
+## Gilbertine Weekend Away
+Working together is crucial for my lab and PhD students, so we go on a yearly trip away.
 <p align="left" style="display:flex; gap:10px;">
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2026/" style="display:inline-block; position:relative;">
     <img src="{{ site.baseurl }}/assets/images/GilbertineIoW2026_small.jpg" alt="Gilbertine research group weekend away, 2026" loading="lazy" width="300" style="display:block;"/>
@@ -91,5 +87,5 @@ Working together is crucial for my lab and PhD student, so we go on a yearly tri
 </p>
 
 
-# Publications
+## Publications
 The [full publications list](/publications/) runs from 2006 to today, with links to papers and project pages.
