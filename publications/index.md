@@ -104,7 +104,7 @@ Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye, Andrew Gilbert, Internat
 ### [Boosting Camera Motion Control for Video Diffusion Transformers](https://soon-yau.github.io/CameraMotionGuidance/)
 <p align="left">
 <a href="https://soon-yau.github.io/CameraMotionGuidance/">
-<img src="{{ site.baseurl }}/assets/images/CamControlBoosting.png" alt="Teaser figure for Boosting Camera Motion Control for Video Diffusion Transformers" loading="lazy" width="400"/>
+<img src="{{ site.baseurl }}/assets/images/CamControlBoosting_small.jpg" alt="Teaser figure for Boosting Camera Motion Control for Video Diffusion Transformers" loading="lazy" width="400"/>
 </a>
 </p>
 Soon Yau Cheong, Duygu Ceylan, Armin Mustafa, Andrew Gilbert, Chun-Hao Paul Huang, The 36th British Machine Vision Conference (BMVC'25) 2025
@@ -194,7 +194,7 @@ Mona Ahmadian, Frank Guerin, Andrew Gilbert, The 35th British Machine Vision Con
 ### [Interpretable Long-term Action Quality Assessment](https://andrewjohngilbert.github.io/InterpretAQA/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/InterpretAQA/">
-<img src="{{ site.baseurl }}/assets/images/IntrpretAQATeaser.png" alt="Teaser figure for Interpretable Long-term Action Quality Assessment" loading="lazy" width="400"/>
+<img src="{{ site.baseurl }}/assets/images/IntrpretAQATeaser_small.jpg" alt="Teaser figure for Interpretable Long-term Action Quality Assessment" loading="lazy" width="400"/>
 </a>
 </p>
 Xu Dong, Xinran Liu, Wanqing Li, Anthony Adeyemi-Ejeye,Andrew Gilbert, The 35th British Machine Vision Conference (BMVC'24) (Oral) 2024
@@ -226,7 +226,7 @@ Will Binning, Sadegh Rahmani, Xu Dong, Andrew Gilbert, Conference on Visual Medi
 ### [Thinking Outside the BBox: Unconstrained Generative Object Compositing](https://andrewjohngilbert.github.io/BBox/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/BBox/">
-<img src="{{ site.baseurl }}/assets/images/BBox_Teaser.png" alt="Teaser figure for Thinking Outside the BBox: Unconstrained Generative Object Compositing" loading="lazy" width="400"/>
+<img src="{{ site.baseurl }}/assets/images/BBox_Teaser_small.jpg" alt="Teaser figure for Thinking Outside the BBox: Unconstrained Generative Object Compositing" loading="lazy" width="400"/>
 </a>
 </p>
 Gemma C Tarrés, Zhe Lin, Zhifei Zhang, Jianming Zhang, Yizhi Song, Dan Ruta, Andrew Gilbert, John Collomosse, Soo Ye Kim, European Conference on Computer Vision ECCV'24 2024
@@ -316,7 +316,7 @@ Soon Cheong, Armin Mustafa, Andrew Gilbert, ICCVWS'23 2nd computer vision for Me
 ### [DECORAIT - DECentralized Opt-in/out Registry for AI Training](https://andrewjohngilbert.github.io/Decorait/)
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/Decorait/">
-<img src="{{ site.baseurl }}/assets/images/Decorait_teaser.png" alt="Teaser figure for DECORAIT - DECentralized Opt-in/out Registry for AI Training" loading="lazy" width="400"/>
+<img src="{{ site.baseurl }}/assets/images/Decorait_teaser_small.jpg" alt="Teaser figure for DECORAIT - DECentralized Opt-in/out Registry for AI Training" loading="lazy" width="400"/>
 </a>
 </p>
 Kar Balan, Alex Black, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collomosse. The 20th ACM SIGGRAPH European Conference on Visual Media Production (CVMP'23), 2023 - Best Paper

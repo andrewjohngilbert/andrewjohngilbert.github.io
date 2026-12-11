@@ -4,7 +4,7 @@ description: "Templates, guidance and resources for PhD students in the Gilberti
 top_bar: true
 ---
 
-<img src="gilbertinelogo/LogoSingleColour2026.png" alt="Gilbertines research group logo" width="360" style="max-width: 100%; height: auto;">
+<img src="../assets/images/GilbertinesLogo_small.jpg" alt="Gilbertines research group logo" width="360" style="max-width: 100%; height: auto;">
 
 # Gilbertine Resources
 ### Templates and guidance for the Gilbertine research group

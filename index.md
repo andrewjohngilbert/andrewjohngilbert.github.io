@@ -67,7 +67,7 @@ Interested in collaborating or pursuing a PhD? [Email me](mailto:andrew.gilbert@
 ## Gilbertine Lab Files
 <p align="left">
 <a href="https://andrewjohngilbert.github.io/gilbertines/">
-  <img src="{{ site.baseurl }}/gilbertines/gilbertinelogo/LogoSingleColour2026.png" alt="Gilbertines research group logo" loading="lazy" width="400"/>
+  <img src="{{ site.baseurl }}/assets/images/GilbertinesLogo_small.jpg" alt="Gilbertines research group logo" loading="lazy" width="400"/>
 </a>
 </p>
 
@@ -77,7 +77,7 @@ Interested in collaborating or pursuing a PhD? [Email me](mailto:andrew.gilbert@
 Working together is crucial for my lab and PhD student, so we go on a yearly trip away
 <p align="left" style="display:flex; gap:10px;">
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2026/" style="display:inline-block; position:relative;">
-    <img src="{{ site.baseurl }}/assets/images/GilbertineIoW2026.jpg" alt="Gilbertine research group weekend away, 2026" loading="lazy" width="300" style="display:block;"/>
+    <img src="{{ site.baseurl }}/assets/images/GilbertineIoW2026_small.jpg" alt="Gilbertine research group weekend away, 2026" loading="lazy" width="300" style="display:block;"/>
     <span style="position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.7); color:#fff; padding:4px 12px; border-radius:6px; font-size:1.5em; font-weight:bold;">2026</span>
   </a>
   <a href="https://andrewjohngilbert.github.io/gilbertineweekendaway2025/" style="display:inline-block; position:relative;">
